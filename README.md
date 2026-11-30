@@ -2,7 +2,9 @@
 
 Matsuko Editor のブラウザ版を、Cloudflare Pages で公開するためのリポジトリです。
 
-- `index.html`：ブラウザ版の本体（1 枚の HTML）。元のリポジトリ（Yahibo-Matsuko）の `apps/editor` で `npm run build:web` を実行すると `dist-pages/index.html` にできるものをそのまま置いています。**このファイルは直接編集しません**（画面を変えるときは元のリポジトリの `apps/editor/src/ui/` を直します）
+- `index.html`：ブラウザ版の本体（1 枚の HTML）。**自動で更新されるので、直接編集しません**（画面を変えるときは元のリポジトリの `apps/editor/src/ui/` を直します）
+- `.github/workflows/sync.yml`：15 分ごとに、元のリポジトリ（Yahibo-Matsuko）のブラウザ版 `src/matsuko-editor.html` を取ってきて、変わっていれば `index.html` を更新して push します。すぐ反映したいときは、GitHub の Actions →「Sync from Yahibo-Matsuko」→「Run workflow」。取ってくる元のブランチは、このファイルの `SRC_BRANCH` で決めます
+- `scripts/wrap.mjs`：Artifact 用の断片を、ふつうの Web ページの形にする
 - `_headers`：Cloudflare Pages の設定。`index.html` を毎回確かめに行くようにして、更新がすぐ届くようにしています
 
 ## Cloudflare Pages の設定

@@ -1,0 +1,46 @@
+# Yahibo-Matsuko のブラウザ版（src/matsuko-editor.html）を取ってきて、変わっていれば index.html を更新する。
+# 更新して push すると、Cloudflare Pages が自動で公開し直す。
+# Yahibo-Matsuko は公開リポジトリなので、取ってくるのにトークンはいらない
+name: Sync from Yahibo-Matsuko
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'   # 15 分ごと（GitHub の混み具合で数分遅れることがある）
+  workflow_dispatch:         # Actions の画面から「Run workflow」ですぐ実行
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+env:
+  # 取ってくる元（ブラウザ版を作っているブランチ）。ブランチが変わったらここを直す
+  SRC_REPO: marimonokeshin/Yahibo-Matsuko
+  SRC_BRANCH: claude/magical-goodall-kudkbj
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ブラウザ版を取ってくる
+        run: |
+          curl -fsSL --retry 3 \
+            "https://raw.githubusercontent.com/${SRC_REPO}/${SRC_BRANCH}/src/matsuko-editor.html?t=$(date +%s)" \
+            -o "$RUNNER_TEMP/fragment.html"
+          node scripts/wrap.mjs "$RUNNER_TEMP/fragment.html" index.html
+
+      - name: 変わっていれば push する
+        run: |
+          if git diff --quiet -- index.html; then
+            echo "変更なし"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Sync browser version from ${SRC_REPO}@${SRC_BRANCH}"
+          git push
