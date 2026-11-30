@@ -1,7 +1,7 @@
-# Yahibo-Matsuko のブラウザ版（src/matsuko-editor.html）を取ってきて、変わっていれば index.html を更新する。
+# MatsukoEditor のブラウザ版（src/matsuko-editor.html）を取ってきて、変わっていれば index.html を更新する。
 # 更新して push すると、Cloudflare Pages が自動で公開し直す。
-# Yahibo-Matsuko は公開リポジトリなので、取ってくるのにトークンはいらない
-name: Sync from Yahibo-Matsuko
+# MatsukoEditor は公開リポジトリなので、取ってくるのにトークンはいらない
+name: Sync from MatsukoEditor
 
 on:
   schedule:
@@ -17,8 +17,8 @@ concurrency:
 
 env:
   # 取ってくる元（ブラウザ版を作っているブランチ）。ブランチが変わったらここを直す
-  SRC_REPO: marimonokeshin/Yahibo-Matsuko
-  SRC_BRANCH: claude/magical-goodall-kudkbj
+  SRC_REPO: marimonokeshin/MatsukoEditor
+  SRC_BRANCH: main
 
 jobs:
   sync:
