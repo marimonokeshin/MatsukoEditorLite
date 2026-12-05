@@ -12356,7 +12356,7 @@ function init$n() {
       });
       else {
         var ua = navigator.userAgent, br = /Edg\//.test(ua) ? "Edge" : /Firefox\//.test(ua) ? "Firefox" : /CriOS|Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : "ブラウザ", os = /iPad|iPhone/.test(ua) || /Macintosh/.test(ua) && navigator.maxTouchPoints > 1 ? "iPadOS / iOS" : /Android/.test(ua) ? "Android" : /Windows/.test(ua) ? "Windows" : /Mac OS X/.test(ua) ? "macOS" : /CrOS/.test(ua) ? "ChromeOS" : /Linux/.test(ua) ? "Linux" : "—";
-        show([["バージョン", "0.20.1（ブラウザ版）"], ["更新日時", "2026/12/06 07:27"], ["ブラウザ", br + " / " + os], ["動作環境", ua]]);
+        show([["バージョン", "0.20.1（ブラウザ版）"], ["更新日時", "2026/12/06 07:36"], ["ブラウザ", br + " / " + os], ["動作環境", ua]]);
       }
     },
     help: function() {
@@ -13193,6 +13193,7 @@ function setProp(cid, key, v) {
         x.setAttribute("aria-valuenow", v);
       }
     });
+    clipInfo(c);
     drawTL();
     sync$1(S.t.edit, E.playing);
     redrawProg();
@@ -13218,6 +13219,16 @@ function setProp(cid, key, v) {
     sync$1(S.t.edit, E.playing);
     drawTL();
   }
+}
+function clipInfo(c) {
+  var set = function(k, v) {
+    [].forEach.call(document.querySelectorAll(".cinf-" + k), function(e) {
+      e.textContent = v;
+    });
+  };
+  set("in", tc(mediaAt(c, c.in)));
+  set("out", tc(mediaAt(c, c.out)));
+  set("len", mmss(cLen(c)));
 }
 function hotEdit(el) {
   var cid = el.dataset.cid, key = el.dataset.k, c = hostById(cid);
@@ -13397,7 +13408,7 @@ function inspector0() {
   var m = c.m ? M(c.m) : null, a = pair ? L.filter(function(x) {
     return T(x.tr).kind === "a";
   })[0] : T(c.tr).kind === "a" ? c : null, v = T(c.tr).kind === "v" ? c : null;
-  var info = kv("素材", h(m ? m.n : c.label || "—")) + kv("トラック", c.tr + (a && v ? " / " + a.tr : "")) + kv("開始", tc(c.start)) + (c.type === "media" ? kv("イン", tc(mediaAt(c, c.in))) + kv("アウト", tc(mediaAt(c, c.out))) : "") + kv("長さ", mmss(cLen(c))) + '<div class="row" style="gap:6px;flex-wrap:wrap;padding:8px 12px 2px">' + btn("再生ヘッドで分割", "split", "", "s") + btn("削除", "delSel", "", "s") + btn("リップル削除", "rdel", "", "s") + (c.link || pair ? btn("リンク解除", "lnk", "", "s") : "") + "</div>";
+  var info = kv("素材", h(m ? m.n : c.label || "—")) + kv("トラック", c.tr + (a && v ? " / " + a.tr : "")) + kv("開始", tc(c.start)) + (c.type === "media" ? kv("イン", tc(mediaAt(c, c.in)), "cinf-in") + kv("アウト", tc(mediaAt(c, c.out)), "cinf-out") : "") + kv("長さ", mmss(cLen(c)), "cinf-len") + '<div class="row" style="gap:6px;flex-wrap:wrap;padding:8px 12px 2px">' + btn("再生ヘッドで分割", "split", "", "s") + btn("削除", "delSel", "", "s") + btn("リップル削除", "rdel", "", "s") + (c.link || pair ? btn("リンク解除", "lnk", "", "s") : "") + "</div>";
   var h2 = fsec("clip", "クリップ", null, info);
   if (speedable(c) && !(v && v.type === "media" && m && m.k === "映像")) h2 += fsec("speed", "再生速度", null, numRow("再生速度", c, "spd") + '<div class="row" style="justify-content:flex-end;padding-top:8px">' + btn("元に戻す", "spdReset", c.id, "s") + "</div>", 1);
   if (v && v.type === "media") h2 += fsec("motion", "モーション・不透明度", null, motionForm(v), 1);
@@ -13699,6 +13710,25 @@ function primary() {
 }
 function carve(tid, a, b, skip) {
   carve$1(ctx(), tid, a, b, skip);
+}
+function settleSel() {
+  var ids = {};
+  S.sel.forEach(function(id) {
+    var c = C(id);
+    if (!c) return;
+    ids[c.id] = 1;
+    if (c.link) P.clips.forEach(function(x) {
+      if (x.link === c.link) ids[x.id] = 1;
+    });
+  });
+  Object.keys(ids).forEach(function(id) {
+    var c = C(id);
+    if (!c || c.type === "trans") return;
+    var e = cEnd(c);
+    if (P.clips.some(function(x) {
+      return x.tr === c.tr && !ids[x.id] && x.start < e - 1e-6 && cEnd(x) > c.start + 1e-6;
+    })) carve(c.tr, c.start, e, ids);
+  });
 }
 function splitList(L, t) {
   var made = splitList$1(ctx(), L, t);
@@ -14070,6 +14100,7 @@ function redo() {
 }
 function changed() {
   mirrorSel();
+  settleSel();
   S.dirty = true;
   clampProg();
   saveP();
@@ -16665,7 +16696,7 @@ function tabs(items2, cur, act, label) {
   }).join("") + "</div>";
 }
 function kv(k, v, cls) {
-  return '<div class="kv"><span>' + k + "</span><span>" + v + "</span></div>";
+  return '<div class="kv"><span>' + k + "</span><span" + (cls ? ' class="' + cls + '"' : "") + ">" + v + "</span></div>";
 }
 function sel(label, opts, cur, style, key) {
   if (opts.indexOf(cur) < 0) opts = [cur].concat(opts);
