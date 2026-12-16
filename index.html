@@ -20,7 +20,7 @@
    色は Spectrum のグレー段階を基準に、パネル(bg1)より入力欄(bg0)を一段沈める。角丸は操作部品 4px、主ボタンは丸型。 */
 :root{color-scheme:dark;
   --bg0:#141414;--bg1:#1c1c1c;--bg2:#232323;--bg3:#2a2a2a;--bg4:#363636;--ln:#0d0d0d;--dv:#303030;
-  --bd:#5a5a5a;--bdh:#7a7a7a;--tr:#5c5c5c;--bd2:#787878;
+  --bd:#5a5a5a;--bdh:#7a7a7a;--bdb:transparent;--bdbh:transparent;--tr:#5c5c5c;--bd2:#787878;
   --tx:#ebebeb;--tx2:#c8c8c8;--mu:#a2a2a2;--wt:#ffffff;--inv:#141414;
   --ac:#378ef0;--ach:#4b9cf5;
   --ok:#33ab84;--wn:#f29423;--er:#ec5b62;
@@ -32,7 +32,7 @@
   --okb:color-mix(in srgb,var(--ok) 20%,var(--bg1));--wnb:color-mix(in srgb,var(--wn) 20%,var(--bg1));--erb:color-mix(in srgb,var(--er) 20%,var(--bg1))}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;
   --bg0:#ffffff;--bg1:#f5f5f5;--bg2:#eeeeee;--bg3:#e6e6e6;--bg4:#d9d9d9;--ln:#d0d0d0;--dv:#e1e1e1;
-  --bd:#b3b3b3;--bdh:#8e8e8e;--tr:#c4c4c4;--bd2:#8e8e8e;
+  --bd:#b3b3b3;--bdh:#8e8e8e;--bdb:transparent;--bdbh:transparent;--tr:#c4c4c4;--bd2:#8e8e8e;
   --tx:#2c2c2c;--tx2:#4b4b4b;--mu:#6e6e6e;--wt:#1a1a1a;--inv:#ffffff;
   --ac:#1473e6;--ach:#0d66d0;--ok:#1f7f5f;--wn:#b45a08;--er:#c9252d;
   --chip:#e1e1e1;--page:#dcdcdc;--lane:#e6e6e6;--lkh:rgba(0,0,0,.06);--monbg:#e4e4e4;--shadow:0 4px 16px rgba(0,0,0,.15);
@@ -40,7 +40,7 @@
   --lbm:#000000}}
 :root[data-theme="light"]{color-scheme:light;
   --bg0:#ffffff;--bg1:#f5f5f5;--bg2:#eeeeee;--bg3:#e6e6e6;--bg4:#d9d9d9;--ln:#d0d0d0;--dv:#e1e1e1;
-  --bd:#b3b3b3;--bdh:#8e8e8e;--tr:#c4c4c4;--bd2:#8e8e8e;
+  --bd:#b3b3b3;--bdh:#8e8e8e;--bdb:transparent;--bdbh:transparent;--tr:#c4c4c4;--bd2:#8e8e8e;
   --tx:#2c2c2c;--tx2:#4b4b4b;--mu:#6e6e6e;--wt:#1a1a1a;--inv:#ffffff;
   --ac:#1473e6;--ach:#0d66d0;--ok:#1f7f5f;--wn:#b45a08;--er:#c9252d;
   --chip:#e1e1e1;--page:#dcdcdc;--lane:#e6e6e6;--lkh:rgba(0,0,0,.06);--monbg:#e4e4e4;--shadow:0 4px 16px rgba(0,0,0,.15);
@@ -48,7 +48,7 @@
   --lbm:#000000}
 :root[data-theme="dark"]{color-scheme:dark;
   --bg0:#141414;--bg1:#1c1c1c;--bg2:#232323;--bg3:#2a2a2a;--bg4:#363636;--ln:#0d0d0d;--dv:#303030;
-  --bd:#5a5a5a;--bdh:#7a7a7a;--tr:#5c5c5c;--bd2:#787878;
+  --bd:#5a5a5a;--bdh:#7a7a7a;--bdb:transparent;--bdbh:transparent;--tr:#5c5c5c;--bd2:#787878;
   --tx:#ebebeb;--tx2:#c8c8c8;--mu:#a2a2a2;--wt:#ffffff;--inv:#141414;
   --ac:#378ef0;--ach:#4b9cf5;--ok:#33ab84;--wn:#f29423;--er:#ec5b62;
   --chip:#333333;--page:#0c0c0c;--lane:#191919;--lkh:rgba(255,255,255,.07);--monbg:#151515;--shadow:0 4px 16px rgba(0,0,0,.5);
@@ -118,8 +118,8 @@ body.fit{overflow:hidden}
 .grow{flex:1}
 .row{display:flex;align-items:center}
 /* アクションボタン */
-.b{height:30px;padding:0 14px;border:1px solid var(--bd);border-radius:4px;background:var(--bg2);color:var(--tx);display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:500;transition:background-color .12s,border-color .12s}
-.b:hover{background:var(--bg4);border-color:var(--bdh)}
+.b{height:30px;padding:0 14px;border:1px solid var(--bdb);border-radius:4px;background:var(--bg2);color:var(--tx);display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:500;transition:background-color .12s,border-color .12s}
+.b:hover{background:var(--bg4);border-color:var(--bdbh)}
 .b:active{background:var(--bg3)}
 .b.s{height:26px;padding:0 10px}
 .b.on{border-color:var(--ac);background:var(--ac);color:#fff}
@@ -127,8 +127,8 @@ body.fit{overflow:hidden}
 /* 主ボタン（丸型） */
 .b.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:500;border-radius:16px;padding:0 18px}
 .b.pri:hover{background:var(--ach);border-color:var(--ach)}
-.b.sec{border-radius:16px;padding:0 18px;border-width:2px;background:none;color:var(--tx2);border-color:var(--bd);font-weight:500}
-.b.sec:hover{background:var(--bg3);color:var(--tx)}
+.b.sec{border-radius:16px;padding:0 18px;border-width:2px;background:var(--bg3);color:var(--tx2);border-color:transparent;font-weight:500}
+.b.sec:hover{background:var(--bg4);color:var(--tx)}
 .b.dash{border-style:dashed;background:none;color:var(--mu)}
 .seg{display:flex}.seg>.b{border-radius:0}.seg>.b+.b{margin-left:-1px}
 .seg>.b:first-child{border-radius:6px 0 0 6px}.seg>.b:last-child{border-radius:0 6px 6px 0}
@@ -195,8 +195,8 @@ input[type=checkbox],input[type=radio]{accent-color:var(--ac);width:14px;height:
 .slr::after{content:'';position:absolute;left:0;width:var(--p);top:9px;height:2px;border-radius:1px;background:var(--tx2)}
 .slr i{position:absolute;top:3px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--bg1);border:2px solid var(--tx2);z-index:1}
 .slr:hover i{border-color:var(--wt)}
-.stp{display:flex;gap:2px}.stp button{width:16px;height:20px;padding:0;border:1px solid var(--bd);border-radius:3px;background:var(--bg2);color:var(--tx2);display:flex;align-items:center;justify-content:center}
-.stp button:hover{background:var(--bg4);border-color:var(--bdh)}
+.stp{display:flex;gap:2px}.stp button{width:16px;height:20px;padding:0;border:1px solid var(--bdb);border-radius:3px;background:var(--bg2);color:var(--tx2);display:flex;align-items:center;justify-content:center}
+.stp button:hover{background:var(--bg4);border-color:var(--bdbh)}
 .fg{display:grid;grid-template-columns:70px 1fr;gap:8px;align-items:center;min-height:36px}.fg>:first-child{color:var(--tx2)}
 
 /* タイムライン */
@@ -261,7 +261,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--ac);width:14px;height:
 .fd .rail i{position:absolute;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg1);border:2px solid var(--tx2);margin-top:-7px}
 .fd .met{width:8px;border-radius:2px;background:var(--bg4);position:relative;overflow:hidden}
 .fd .met i{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(0deg,var(--ok) 75%,var(--wn) 92%)}
-.ms{display:flex;gap:2px}.ms button{width:24px;height:20px;padding:0;border:1px solid var(--bd);border-radius:3px;background:var(--bg2);font-size:11px;font-weight:500}
+.ms{display:flex;gap:2px}.ms button{width:24px;height:20px;padding:0;border:1px solid var(--bdb);border-radius:3px;background:var(--bg2);font-size:11px;font-weight:500}
 .ms button:hover{border-color:var(--bdh)}
 .ms button[aria-pressed=true]{background:var(--ac);color:#fff;border-color:var(--ac)}
 .ms button+button[aria-pressed=true]{background:var(--wn);color:#2a1a00;border-color:var(--wn)}
@@ -595,8 +595,8 @@ body.cvmove,body.cvmove *{cursor:move!important}
 /* ---------- Adobe Spectrum 風の部品（spectrum.ts と合わせて） ----------
    Picker：ボタンと一覧。ボタン：アクションボタン（角丸 4px）と、強調・次点のボタン（丸い端）。文字の欄・チェックボックス */
 select[data-spk]{display:none!important}
-.spk{height:30px;min-width:0;display:inline-flex;align-items:center;gap:8px;padding:0 10px 0 11px;border:1px solid var(--bd);border-radius:4px;background:var(--bg2);color:var(--tx);font:inherit;text-align:left;cursor:pointer;transition:border-color .12s,background-color .12s}
-.spk:hover{border-color:var(--bdh);background:var(--bg3)}
+.spk{height:30px;min-width:0;display:inline-flex;align-items:center;gap:8px;padding:0 10px 0 11px;border:1px solid var(--bdb);border-radius:4px;background:var(--bg2);color:var(--tx);font:inherit;text-align:left;cursor:pointer;transition:border-color .12s,background-color .12s}
+.spk:hover{border-color:var(--bdbh);background:var(--bg3)}
 .spk[aria-expanded="true"]{border-color:var(--tx2);background:var(--bg3)}
 .spk:focus-visible{outline:none;box-shadow:0 0 0 2px var(--bg0),0 0 0 4px var(--ac)}
 .spk:disabled{opacity:.45;cursor:default}
@@ -655,6 +655,12 @@ input[type=checkbox]:focus-visible,input[type=radio]:focus-visible{outline:none;
 /* プレビューの拡大率（押すと全体表示に戻る） */
 .mon .pvz{position:absolute;right:8px;bottom:8px;z-index:5;height:22px;padding:0 8px;border:0;border-radius:11px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-variant-numeric:tabular-nums;cursor:pointer}
 .mon .pvz:hover{background:rgba(0,0,0,.8)}
+/* 編集ページのプレビューの最大化（ACT.pvMax）：上の帯の下の全体に広げる。下の再生の帯はそのまま使う */
+#page.pvmaxp{position:relative}
+#page .pvmax{position:absolute;inset:0;z-index:40;height:auto!important}
+#page .pvmax>.mon{flex:1!important;height:auto!important;background:#000}
+#page .pvmax>.mon>canvas[data-prog]{height:100%!important;width:auto;max-width:100%}
+#page .pvmax>.mon>.split.v{display:none}
 /* 端までスクロールしたときに、ブラウザの「戻る」や画面全体のバウンドを起こさない */
 html,body{overscroll-behavior:none}
 .scroll,[data-body],[data-heads]{overscroll-behavior:contain}
@@ -811,7 +817,7 @@ button.mxslot{border:0;color:var(--tx);font:inherit;font-size:10px;text-align:le
 .atl{flex:1;display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--bg0)}
 .atl-tb{height:42px;flex:none;display:flex;align-items:center;gap:8px;padding:0 10px;background:var(--bg1);border-bottom:1px solid var(--dv);white-space:nowrap;overflow:hidden}
 .atl-g{display:flex;align-items:center;gap:2px;padding-right:8px;border-right:1px solid var(--dv)}
-.atl-time{height:30px;flex:none;display:flex;align-items:center;gap:8px;padding:0 10px;background:#111;border:1px solid var(--bd);border-radius:3px;color:#e8e8e8;font:600 16px/1 ui-monospace,"SF Mono","DejaVu Sans Mono",Menlo,monospace;letter-spacing:.03em;cursor:pointer}
+.atl-time{height:30px;flex:none;display:flex;align-items:center;gap:8px;padding:0 10px;background:#111;border:1px solid transparent;border-radius:3px;color:#e8e8e8;font:600 16px/1 ui-monospace,"SF Mono","DejaVu Sans Mono",Menlo,monospace;letter-spacing:.03em;cursor:pointer}
 .atl-time small{font-size:10px;color:var(--mu)}
 .atl-tb .mxauto{width:auto}
 .atl-tb .atl-snapto{width:auto}
@@ -9485,6 +9491,7 @@ function init$F() {
     ["zin", "表示", "タイムラインを拡大", ["+", "=", ";"]],
     ["zout", "表示", "タイムラインを縮小", ["-"]],
     ["zfit", "表示", "タイムライン全体を表示", ["\\", "¥"]],
+    ["pvMax", "表示", "プレビューを最大化／元に戻す（編集）", ["F"]],
     ["thUp", "表示", "トラックを高くする（選んだクリップのトラック、なければすべて）", ["Alt+ArrowUp"]],
     ["thDn", "表示", "トラックを低くする（同じ）", ["Alt+ArrowDown"]],
     ["aPlaySel", "オーディオ", "選択範囲を再生", ["Shift+Space"]],
@@ -17625,7 +17632,7 @@ function init$r() {
       left = '<div class="scroll">' + cat2("std", "標準テキストスタイル", styleGallery()) + cat2("mine", "マイテンプレート", myGallery()) + "</div>";
     }
     var ins = inspector$1();
-    return '<div class="pn l" style="width:' + (PW.editL || insWidth()) + 'px">' + splitter("editL", "l") + assetTabs(S.etab === "text" || S.etab === "trans" || S.etab === "shape" ? S.etab : "assets") + left + '</div><div class="pc" style="background:var(--bg0)"><div ' + pvh("editP", 280) + ';flex:none;display:flex;flex-direction:column;background:var(--bg1)">' + ph("プレビュー", '<span class="x">全長 ' + mmss(progDur()) + "</span>") + '<div class="mon" style="flex:1;min-height:0"><canvas data-prog ' + canvasAttrs() + " " + pvh("editP", 203) + ';width:auto;aspect-ratio:var(--ar,16/9);max-width:100%;object-fit:contain;display:block"></canvas>' + vsplitter("editP") + '</div><div class="tp" style="height:34px;border-bottom:0;padding:0 12px"><span class="row tpl"><span class="tc" data-time="edit">' + tc(S.t.edit) + '</span><button class="ib tlib' + (S.snap ? " on" : "") + '" aria-pressed="' + S.snap + '"' + A("snapT") + ' title="スナップ（N キー）" aria-label="スナップ">' + ic("magnet", 16) + '</button><button class="ib tlib" aria-label="トラックを追加" title="トラックを追加"' + A("addTrk") + ">" + ic("addTrk", 16) + '</button></span><span class="mid">' + ibtn("inPt", "イン点を設定（I キー）", "pin") + ibtn("outPt", "アウト点を設定（O キー）", "pout") + '<span class="vsep"></span>' + ibtn("prevCut", "前の編集点へ（↑）", "prev") + ibtn("back", "1フレーム戻る（←）", "fb") + playBtn(E.playing) + ibtn("fwd", "1フレーム進む（→）", "ff") + ibtn("nextCut", "次の編集点へ（↓）", "next") + '<span class="vsep"></span>' + ibtn("split", "再生ヘッドで分割（S キー）", "split") + '</span><span class="end row" style="justify-content:flex-end;gap:6px"><button class="b s" style="height:24px;padding:0 8px;border:0;background:none;color:var(--mu)" title="プレビューの画質"' + A("psOpen") + ">" + pqLabel() + "</button>" + ibtn("full", "全画面", "todo") + "</span></div></div>" + tlPanel() + "</div>" + /* インスペクタ：幅は固定（前にドラッグで広げられた最大の幅の 85%）。見出しの右のボタンで閉じて、細い帯にできる */
+    return '<div class="pn l" style="width:' + (PW.editL || insWidth()) + 'px">' + splitter("editL", "l") + assetTabs(S.etab === "text" || S.etab === "trans" || S.etab === "shape" ? S.etab : "assets") + left + '</div><div class="pc" style="background:var(--bg0)"><div ' + (S.pvMax ? 'class="pvmax" ' : "") + pvh("editP", 280) + ';flex:none;display:flex;flex-direction:column;background:var(--bg1)">' + ph("プレビュー", '<span class="x">全長 ' + mmss(progDur()) + "</span>") + '<div class="mon" style="flex:1;min-height:0"><canvas data-prog ' + canvasAttrs() + " " + pvh("editP", 203) + ';width:auto;aspect-ratio:var(--ar,16/9);max-width:100%;object-fit:contain;display:block"></canvas>' + vsplitter("editP") + '</div><div class="tp" style="height:34px;border-bottom:0;padding:0 12px"><span class="row tpl"><span class="tc" data-time="edit">' + tc(S.t.edit) + '</span><button class="ib tlib' + (S.snap ? " on" : "") + '" aria-pressed="' + S.snap + '"' + A("snapT") + ' title="スナップ（N キー）" aria-label="スナップ">' + ic("magnet", 16) + '</button><button class="ib tlib" aria-label="トラックを追加" title="トラックを追加"' + A("addTrk") + ">" + ic("addTrk", 16) + '</button></span><span class="mid">' + ibtn("inPt", "イン点を設定（I キー）", "pin") + ibtn("outPt", "アウト点を設定（O キー）", "pout") + '<span class="vsep"></span>' + ibtn("prevCut", "前の編集点へ（↑）", "prev") + ibtn("back", "1フレーム戻る（←）", "fb") + playBtn(E.playing) + ibtn("fwd", "1フレーム進む（→）", "ff") + ibtn("nextCut", "次の編集点へ（↓）", "next") + '<span class="vsep"></span>' + ibtn("split", "再生ヘッドで分割（S キー）", "split") + '</span><span class="end row" style="justify-content:flex-end;gap:6px"><button class="b s" style="height:24px;padding:0 8px;border:0;background:none;color:var(--mu)" title="プレビューの画質"' + A("psOpen") + ">" + pqLabel() + "</button>" + ibtn(S.pvMax ? "shrink" : "full", S.pvMax ? "プレビューを元に戻す（" + (keyOf$2("pvMax") || "Esc") + " キー）" : "プレビューを最大化（" + keyOf$2("pvMax") + " キー）", "pvMax", S.pvMax ? "on" : "") + "</span></div></div>" + tlPanel() + "</div>" + /* インスペクタ：幅は固定（前にドラッグで広げられた最大の幅の 85%）。見出しの右のボタンで閉じて、細い帯にできる */
     (insClosed() ? '<div class="pn r insc"><button class="ib" aria-label="インスペクタを開く" title="インスペクタを開く"' + A("insToggle") + ">" + ic("chevL", 16) + '</button><span class="vt">インスペクタ</span></div>' : asrTab() ? '<div class="pn r" style="width:' + insWidth() + 'px">' + insHead("") + asrPanel() + "</div>" : '<div class="pn r" style="width:' + insWidth() + 'px">' + insHead(h(ins.name)) + '<div class="scroll">' + ins.html + (P.sample ? '<div style="padding:10px 16px 12px"><div style="font-weight:500;margin-bottom:6px">コメント</div><div class="box"><span class="t-lb">山本（講師）</span><br>質問テロップを入れて意図を伝えましょう。</div></div>' : "") + "</div></div>");
   };
 }
@@ -20958,7 +20965,7 @@ function dlg$2(body, btns) {
 }
 var LIST = [];
 function teamPick() {
-  if (!teamOk()) return toast(HOST ? "Yahibo Studio Portal でログインしてください" : "Yahibo Studio にログインしてください");
+  if (!teamOk()) return toast(HOST ? "Yahibo Studio でログインしてください" : "Yahibo Studio にログインしてください");
   dlg$2('<p class="mu">読み込んでいます…</p>', btn("閉じる", "dlgNo", "", "sec"));
   api("projects").then(function(j) {
     LIST = (j.projects || []).filter(function(p) {
@@ -21003,7 +21010,7 @@ function fetchSnap(id) {
 function teamImport() {
   var st = scriptSettings();
   if (!st.team) return teamPick();
-  if (!teamOk()) return toast(HOST ? "Yahibo Studio Portal でログインしてください" : "Yahibo Studio にログインしてください");
+  if (!teamOk()) return toast(HOST ? "Yahibo Studio でログインしてください" : "Yahibo Studio にログインしてください");
   toast("チームのプロジェクトを読み込んでいます…");
   fetchSnap(st.team).then(function(o) {
     S.scrNotice = false;
@@ -22510,6 +22517,15 @@ function init$i() {
       draw();
       toast("スナップを" + (S.snap ? "オンにしました" : "オフにしました"));
     },
+    /* 編集ページのプレビューを、上の帯の下の全体に広げる／元に戻す（F キー・Esc） */
+    pvMax: function(on) {
+      if (on == null) on = !S.pvMax;
+      if (on && S.page !== "edit") return;
+      S.pvMax = !!on;
+      var pg = document.getElementById("page");
+      if (pg) pg.classList.toggle("pvmaxp", S.pvMax);
+      draw();
+    },
     /* クリップの色：選んでいるクリップ（リンクしたものも）に。-1 で元の色 */
     clipClr: function(v) {
       var n = +v, L = S.sel.map(C).filter(Boolean);
@@ -23358,7 +23374,7 @@ function init$i() {
       });
       else {
         var ua = navigator.userAgent, br = /Edg\//.test(ua) ? "Edge" : /Firefox\//.test(ua) ? "Firefox" : /CriOS|Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : "ブラウザ", os = /iPad|iPhone/.test(ua) || /Macintosh/.test(ua) && navigator.maxTouchPoints > 1 ? "iPadOS / iOS" : /Android/.test(ua) ? "Android" : /Windows/.test(ua) ? "Windows" : /Mac OS X/.test(ua) ? "macOS" : /CrOS/.test(ua) ? "ChromeOS" : /Linux/.test(ua) ? "Linux" : "—";
-        show([["バージョン", "0.44.9（ブラウザ版）"], ["更新日時", "2026/12/16 15:47"], ["ブラウザ", br + " / " + os], ["動作環境", ua]]);
+        show([["バージョン", "0.45.0（ブラウザ版）"], ["更新日時", "2026/12/16 22:36"], ["ブラウザ", br + " / " + os], ["動作環境", ua]]);
       }
     },
     help: function() {
@@ -24952,7 +24968,7 @@ function teamApi(path2, body) {
 }
 function tapi(path2, body, keep2) {
   var t = teamWho();
-  if (!t || !teamBase()) return Promise.reject(new Error(HOST ? "Yahibo Studio Portal でログインしてください" : "Yahibo Studio にログインしてください"));
+  if (!t || !teamBase()) return Promise.reject(new Error(HOST ? "Yahibo Studio でログインしてください" : "Yahibo Studio にログインしてください"));
   var o = { method: body ? "POST" : "GET", headers: { "x-pid": t.pid, "x-tok": t.tok }, cache: "no-store" };
   if (body) {
     o.headers["content-type"] = "application/json";
@@ -25052,7 +25068,7 @@ function attachShare() {
 var SHL = [];
 function shareStart() {
   var c = cur();
-  if (!shareOk()) return toast(HOST ? "Yahibo Studio Portal でログインしてください" : "Yahibo Studio にログインしてください");
+  if (!shareOk()) return toast(HOST ? "Yahibo Studio でログインしてください" : "Yahibo Studio にログインしてください");
   if (!c) return toast(HOST ? "Google ドライブに保存してから共有してください" : "OneDrive か Google ドライブに保存してから共有してください");
   if (c.sh && !c.sh.mine) return toast("ほかの人のファイルは共有できません");
   PV$1 = c.pv;
@@ -25124,7 +25140,7 @@ function shareStop(i) {
   if (!p || !c || !c.sh) return;
   dlg$1(
     "共有をやめる",
-    "<p>「" + h(p.name || "") + "」のメンバーの Portal に、このプロジェクトを出さないようにします。クラウドのファイルとその共有の設定は、そのまま残ります。</p>",
+    "<p>「" + h(p.name || "") + "」のメンバーの Yahibo Studio に、このプロジェクトを出さないようにします。クラウドのファイルとその共有の設定は、そのまま残ります。</p>",
     btn("キャンセル", "dlgNo", "", "sec") + btn("共有をやめる", "shareStopOk", String(i), "pri"),
     460
   );
@@ -25187,7 +25203,7 @@ function openShare(pj, pv2, fid) {
   }
   if (!shareOk()) {
     progressHide();
-    toast(HOST ? "Yahibo Studio Portal でログインしてください" : "Yahibo Studio にログインしてください");
+    toast(HOST ? "Yahibo Studio でログインしてください" : "Yahibo Studio にログインしてください");
     return;
   }
   PV$1 = pv2;
@@ -28602,6 +28618,7 @@ function init$e() {
     outPt: '<path d="M16 4H9v2h5v12H9v2h7z"/>',
     loop: '<path d="M7 7h10v3l4-4-4-4v3H5v6h2zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2z"/>',
     full: '<path d="M5 5h5v2H7v3H5zm9 0h5v5h-2V7h-3zM5 14h2v3h3v2H5zm12 0h2v5h-5v-2h3z"/>',
+    shrink: '<path d="M8 5h2v5H5V8h3zm6 0h2v3h3v2h-5zM5 14h5v5H8v-3H5zm9 0h5v2h-3v3h-2z"/>',
     select: '<path d="M6 3l12 9-5 1 3 6-2.5 1-3-6-4 3z"/>',
     split: '<path d="M11 3h2v18h-2zM4 7l5 5-5 5zM20 7l-5 5 5 5z"/>',
     trash: '<path d="M8 4h8l1 2h4v2H3V6h4zM5 9h14l-1 12H6z"/>',
@@ -28704,7 +28721,7 @@ function ib(act, v, icon2, name) {
 }
 function phoneHead(o) {
   var edit = S.page === "edit";
-  var left = edit ? '<a class="phi" href="' + o.portal + '" title="Yahibo Studio Portal" aria-label="Yahibo Studio Portal">' + phIc("home") + "</a>" : ib("go", "edit", "back", "編集に戻る");
+  var left = edit ? '<a class="phi" href="' + o.portal + '" title="Yahibo Studio" aria-label="Yahibo Studio">' + phIc("home") + "</a>" : ib("go", "edit", "back", "編集に戻る");
   var mid = edit ? '<button class="pjn" data-a="projRename" title="プロジェクト名を変更" aria-label="プロジェクト名を変更">' + h(o.name) + "</button>" + (o.bare ? "" : '<span class="t-ok" data-saved>● ' + h(o.saved) + "</span>") : '<span class="phti">' + h(o.title) + "</span>";
   return left + mid + ib("phMenu", null, "menu", "メニュー") + (S.page === "export" ? "" : '<button class="phx" data-a="go" data-v="export">書き出し</button>');
 }
@@ -28780,7 +28797,7 @@ function head() {
     if (mb2) top.appendChild(mb2);
     return;
   }
-  top.innerHTML = (HOST ? '<button class="pthome"' + A("openPortal") + ' title="Yahibo Studio Portal" aria-label="Yahibo Studio Portal">' : '<a class="pthome" href="' + PORTAL_URL + '" title="Yahibo Studio Portal" aria-label="Yahibo Studio Portal">') + '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9l7-6 7 6v8H12v-5H8v5H3z"/></svg>' + (HOST ? "</button>" : "</a>") + '<span class="logo">Matsuko Editor</span><span class="grow"></span>' + (m.bare ? "" : '<button class="pjn"' + A("projRename") + ">" + h(projName() || (P.sample ? D$2.title : "新規プロジェクト")) + "</button>") + '<span class="grow"></span>' + (m.bare ? "" : (P.sample ? '<span class="mu">' + m.role + "</span>" : "") + cloudBadge() + (S.pkgRo ? '<span class="t-wn" title="' + h((S.pkgRo.user || "") + (S.pkgRo.host ? "（" + S.pkgRo.host + "）" : "") + " が編集中") + '">読み取り専用</span>' : "") + '<span class="t-ok" data-saved>' + (S.savedAt ? "● 自動保存済み " + S.savedAt : HOST ? "" : "● このブラウザに自動保存") + "</span>" + (m.people && P.sample ? '<span class="av" aria-label="作業中のメンバー">' + D$2.people.map(function(p) {
+  top.innerHTML = (HOST ? '<button class="pthome"' + A("openPortal") + ' title="Yahibo Studio" aria-label="Yahibo Studio">' : '<a class="pthome" href="' + PORTAL_URL + '" title="Yahibo Studio" aria-label="Yahibo Studio">') + '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 9l7-6 7 6v8H12v-5H8v5H3z"/></svg>' + (HOST ? "</button>" : "</a>") + '<span class="logo">Matsuko Editor</span><span class="grow"></span>' + (m.bare ? "" : '<button class="pjn"' + A("projRename") + ">" + h(projName() || (P.sample ? D$2.title : "新規プロジェクト")) + "</button>") + '<span class="grow"></span>' + (m.bare ? "" : (P.sample ? '<span class="mu">' + m.role + "</span>" : "") + cloudBadge() + (S.pkgRo ? '<span class="t-wn" title="' + h((S.pkgRo.user || "") + (S.pkgRo.host ? "（" + S.pkgRo.host + "）" : "") + " が編集中") + '">読み取り専用</span>' : "") + '<span class="t-ok" data-saved>' + (S.savedAt ? "● 自動保存済み " + S.savedAt : HOST ? "" : "● このブラウザに自動保存") + "</span>" + (m.people && P.sample ? '<span class="av" aria-label="作業中のメンバー">' + D$2.people.map(function(p) {
     return '<span style="background:' + p[1] + ";color:" + p[2] + '">' + p[0] + "</span>";
   }).join("") + "</span>" : ""));
   if (mb2) top.insertBefore(mb2, top.querySelector(".logo").nextSibling);
@@ -28845,6 +28862,11 @@ function go(p) {
   if (!R[p]) return;
   stopAll();
   closeMenu();
+  if (S.pvMax && p !== S.page) {
+    S.pvMax = false;
+    var pg = document.getElementById("page");
+    if (pg) pg.classList.remove("pvmaxp");
+  }
   S.page = p;
   persist();
   draw();
@@ -34169,7 +34191,9 @@ function init$6() {
     if (e.key === "Escape") {
       closeMenu();
       if (!document.getElementById("dlg").hidden) ACT.dlgNo();
-      else if ((S.page === "edit" || S.page === "fx") && S.sel.length) {
+      else if (S.pvMax && S.page === "edit") {
+        ACT.pvMax(false);
+      } else if ((S.page === "edit" || S.page === "fx") && S.sel.length) {
         S.sel = [];
         draw();
       }
