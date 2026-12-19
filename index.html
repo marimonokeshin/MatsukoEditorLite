@@ -20,9 +20,9 @@
    色は Spectrum のグレー段階を基準に、パネル(bg1)より入力欄(bg0)を一段沈める。角丸は操作部品 4px、主ボタンは丸型。 */
 :root{color-scheme:dark;
   --bg0:#141414;--bg1:#1c1c1c;--bg2:#232323;--bg3:#2a2a2a;--bg4:#363636;--ln:#0d0d0d;--dv:#303030;
-  --bd:#5a5a5a;--bdh:#7a7a7a;--bdb:transparent;--bdbh:transparent;--tr:#5c5c5c;--bd2:#787878;
+  --bd:#5a5a5a;--bdh:#7a7a7a;--bdb:#383838;--bdbh:#505050;--tr:#5c5c5c;--bd2:#787878;
   --tx:#ebebeb;--tx2:#c8c8c8;--mu:#a2a2a2;--wt:#ffffff;--inv:#141414;
-  --ac:#378ef0;--ach:#4b9cf5;
+  --ac:#7bb1ba;--ach:#7bb1ba;
   --ok:#33ab84;--wn:#f29423;--er:#ec5b62;
   --chip:#333333;--page:#0c0c0c;--lane:#191919;--lkh:rgba(255,255,255,.07);--monbg:#151515;--shadow:0 4px 16px rgba(0,0,0,.5);
   --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23c8c8c8' stroke-width='1.6'/%3E%3C/svg%3E");
@@ -31,26 +31,26 @@
   --lb:color-mix(in srgb,var(--ac) 62%,var(--lbm));
   --okb:color-mix(in srgb,var(--ok) 20%,var(--bg1));--wnb:color-mix(in srgb,var(--wn) 20%,var(--bg1));--erb:color-mix(in srgb,var(--er) 20%,var(--bg1))}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;
-  --bg0:#ffffff;--bg1:#f5f5f5;--bg2:#eeeeee;--bg3:#e6e6e6;--bg4:#d9d9d9;--ln:#d0d0d0;--dv:#e1e1e1;
-  --bd:#b3b3b3;--bdh:#8e8e8e;--bdb:transparent;--bdbh:transparent;--tr:#c4c4c4;--bd2:#8e8e8e;
+  --bg0:#ffffff;--bg1:#f5f5f5;--bg2:#eeeeee;--bg3:#e6e6e6;--bg4:#d9d9d9;--ln:#9dc5cc;--dv:#9dc5cc;
+  --bd:#9dc5cc;--bdh:#9dc5cc;--bdb:#9dc5cc;--bdbh:#9dc5cc;--tr:#9dc5cc;--bd2:#9dc5cc;
   --tx:#2c2c2c;--tx2:#4b4b4b;--mu:#6e6e6e;--wt:#1a1a1a;--inv:#ffffff;
-  --ac:#1473e6;--ach:#0d66d0;--ok:#1f7f5f;--wn:#b45a08;--er:#c9252d;
+  --ac:#7bb1ba;--ach:#7bb1ba;--ok:#1f7f5f;--wn:#b45a08;--er:#c9252d;
   --chip:#e1e1e1;--page:#dcdcdc;--lane:#e6e6e6;--lkh:rgba(0,0,0,.06);--monbg:#e4e4e4;--shadow:0 4px 16px rgba(0,0,0,.15);
   --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%234b4b4b' stroke-width='1.6'/%3E%3C/svg%3E");
   --lbm:#000000}}
 :root[data-theme="light"]{color-scheme:light;
-  --bg0:#ffffff;--bg1:#f5f5f5;--bg2:#eeeeee;--bg3:#e6e6e6;--bg4:#d9d9d9;--ln:#d0d0d0;--dv:#e1e1e1;
-  --bd:#b3b3b3;--bdh:#8e8e8e;--bdb:transparent;--bdbh:transparent;--tr:#c4c4c4;--bd2:#8e8e8e;
+  --bg0:#ffffff;--bg1:#f5f5f5;--bg2:#eeeeee;--bg3:#e6e6e6;--bg4:#d9d9d9;--ln:#9dc5cc;--dv:#9dc5cc;
+  --bd:#9dc5cc;--bdh:#9dc5cc;--bdb:#9dc5cc;--bdbh:#9dc5cc;--tr:#9dc5cc;--bd2:#9dc5cc;
   --tx:#2c2c2c;--tx2:#4b4b4b;--mu:#6e6e6e;--wt:#1a1a1a;--inv:#ffffff;
-  --ac:#1473e6;--ach:#0d66d0;--ok:#1f7f5f;--wn:#b45a08;--er:#c9252d;
+  --ac:#7bb1ba;--ach:#7bb1ba;--ok:#1f7f5f;--wn:#b45a08;--er:#c9252d;
   --chip:#e1e1e1;--page:#dcdcdc;--lane:#e6e6e6;--lkh:rgba(0,0,0,.06);--monbg:#e4e4e4;--shadow:0 4px 16px rgba(0,0,0,.15);
   --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%234b4b4b' stroke-width='1.6'/%3E%3C/svg%3E");
   --lbm:#000000}
 :root[data-theme="dark"]{color-scheme:dark;
   --bg0:#141414;--bg1:#1c1c1c;--bg2:#232323;--bg3:#2a2a2a;--bg4:#363636;--ln:#0d0d0d;--dv:#303030;
-  --bd:#5a5a5a;--bdh:#7a7a7a;--bdb:transparent;--bdbh:transparent;--tr:#5c5c5c;--bd2:#787878;
+  --bd:#5a5a5a;--bdh:#7a7a7a;--bdb:#383838;--bdbh:#505050;--tr:#5c5c5c;--bd2:#787878;
   --tx:#ebebeb;--tx2:#c8c8c8;--mu:#a2a2a2;--wt:#ffffff;--inv:#141414;
-  --ac:#378ef0;--ach:#4b9cf5;--ok:#33ab84;--wn:#f29423;--er:#ec5b62;
+  --ac:#7bb1ba;--ach:#7bb1ba;--ok:#33ab84;--wn:#f29423;--er:#ec5b62;
   --chip:#333333;--page:#0c0c0c;--lane:#191919;--lkh:rgba(255,255,255,.07);--monbg:#151515;--shadow:0 4px 16px rgba(0,0,0,.5);
   --chev:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23c8c8c8' stroke-width='1.6'/%3E%3C/svg%3E");
   --lbm:#ffffff}
@@ -80,7 +80,7 @@ body.fit{overflow:hidden}
 
 /* ヘッダー */
 #top{height:44px;flex:none;display:flex;align-items:center;gap:16px;padding:0 20px;background:var(--bg1);border-bottom:1px solid var(--ln);white-space:nowrap}
-#top .logo{font-size:15px;color:var(--ac);font-weight:600;letter-spacing:.01em}
+#top .logo{font-size:15px;color:var(--tx);font-weight:600;letter-spacing:.01em}
 #top .pthome{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;margin-right:-4px;border-radius:6px;color:var(--tx2);flex:none}
 #top .pthome:hover{background:var(--bg3);color:var(--tx)}
 #top button.pthome{border:0;background:none;padding:0;cursor:pointer}#top button.pthome:hover{background:var(--bg3)}
@@ -127,8 +127,8 @@ body.fit{overflow:hidden}
 /* 主ボタン（丸型） */
 .b.pri{background:var(--ac);border-color:var(--ac);color:#fff;font-weight:500;border-radius:16px;padding:0 18px}
 .b.pri:hover{background:var(--ach);border-color:var(--ach)}
-.b.sec{border-radius:16px;padding:0 18px;border-width:2px;background:var(--bg3);color:var(--tx2);border-color:transparent;font-weight:500}
-.b.sec:hover{background:var(--bg4);color:var(--tx)}
+.b.sec{border-radius:16px;padding:0 18px;border-width:2px;background:none;color:var(--tx2);border-color:var(--bd);font-weight:500}
+.b.sec:hover{background:var(--bg3);color:var(--tx)}
 .b.dash{border-style:dashed;background:none;color:var(--mu)}
 .seg{display:flex}.seg>.b{border-radius:0}.seg>.b+.b{margin-left:-1px}
 .seg>.b:first-child{border-radius:6px 0 0 6px}.seg>.b:last-child{border-radius:0 6px 6px 0}
@@ -210,19 +210,19 @@ input[type=checkbox],input[type=radio]{accent-color:var(--ac);width:14px;height:
 .tl .rd{position:absolute;left:0;right:0;top:28px;height:3px;background:#3fb950}
 .tl .lane{position:absolute;left:0;right:0;background:var(--lane)}
 .tl .ci{position:absolute;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer}
-.ci.video{background:#8fd3ee;border:1px solid #d9f3fc}
-.ci.video.on{background:#bfe9f8;box-shadow:inset 0 0 0 2px var(--wt)}
+.ci.video{background:#7bb1ba;border:1px solid #cfe4e7}
+.ci.video.on{background:#a9cfd5;box-shadow:inset 0 0 0 2px var(--wt)}
 .ci .chd{height:18px;display:flex;align-items:center;gap:4px;padding:0 5px;color:#06222f}
 .ci .fm{position:absolute;left:0;right:0;top:18px;bottom:0;opacity:.95}
-.ci.title{background:#8fd3ee;border:1px solid #d9f3fc;display:flex;align-items:center;gap:4px;padding:0 6px;color:#06222f}
-.ci.title.on{background:#bfe9f8;box-shadow:inset 0 0 0 2px var(--wt)}
+.ci.title{background:#7bb1ba;border:1px solid #cfe4e7;display:flex;align-items:center;gap:4px;padding:0 6px;color:#06222f}
+.ci.title.on{background:#a9cfd5;box-shadow:inset 0 0 0 2px var(--wt)}
 .ci.title.shape{background:#f3c27a;border-color:#fbe4c2;color:#3a2400}
 .ci.title.shape.on{background:#f8dbab}
 .ci.adj{background:#b565d6;border:1px solid #e4b8f5;color:#26072f;padding:0 10px;line-height:18px}
 .ci.trans{background:repeating-linear-gradient(135deg,#3d7fd9 0 8px,#5a95e6 8px 16px);border:1px solid #a9c9f5;color:#fff;padding:0 8px;line-height:18px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .ci.na{background:#8e6bd1;border:1px solid #cdb8f2;color:#14072e;padding:0 10px}
-.ci.bgm{background:repeating-linear-gradient(135deg,#1aa184 0 6px,#25bf98 6px 12px);border:1px solid #7fe0c4;color:#032a20;padding:0 10px}
-.ci.wave{background:#2f78b7;border:1px solid #8cc4ee;cursor:default}
+.ci.bgm{background:repeating-linear-gradient(135deg,#4f8f99 0 6px,#5fa0aa 6px 12px);border:1px solid #a9cfd5;color:#032a20;padding:0 10px}
+.ci.wave{background:#3a7680;border:1px solid #9dc5cc;cursor:default}
 .ci.trk{background:#8a6a1c;color:#fff3d6;padding:0 8px}
 .ci.tr{background:repeating-linear-gradient(135deg,rgba(255,255,255,.6) 0 3px,transparent 3px 7px);border:1px solid #fff;cursor:default}
 .ci.fxm{width:14px;height:14px;background:#ffb02e;color:#3a2200;font-size:9px;font-style:italic;font-weight:500;text-align:center;line-height:14px;cursor:default}
@@ -296,6 +296,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--ac);width:14px;height:
 .tl2 .hin{position:relative}
 .tl2 .hrow{position:absolute;left:0;right:0;padding:0 6px 0 10px;display:flex;align-items:center;gap:3px;color:var(--tx2);border-bottom:1px solid var(--ln);overflow:hidden;white-space:nowrap}
 .tl2 .hrow b{font-weight:500;width:22px;flex:none}
+.tl2 .hrow .trnm{width:72px;min-width:0;height:20px;padding:0 4px;font-size:11px}
 .tl2 .hrow .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
 .tl2 .hrow.off b,.tl2 .hrow.off .nm{opacity:.45}
 .tl2 .hrow.tgt{box-shadow:inset 3px 0 0 var(--ac)}
@@ -316,8 +317,8 @@ input[type=checkbox],input[type=radio]{accent-color:var(--ac);width:14px;height:
 .tl2 .ci .cl{position:absolute;left:6px;top:2px;line-height:14px;font-weight:500;pointer-events:none;z-index:1;color:#06222f;text-shadow:0 0 3px rgba(255,255,255,.5)}
 .tl2 .ci.wave .cl{color:#fff;text-shadow:0 0 3px rgba(0,0,0,.8)}
 /* 音声のクリップ：無地の背景に、明るい色で波形を描く */
-.tl2 .ci.snd.wave{background:#22639a;border-color:#7fbde8}
-.tl2 .ci.snd.bgm{background:#157a63;border-color:#6fd8b8}
+.tl2 .ci.snd.wave{background:#2f6670;border-color:#9dc5cc}
+.tl2 .ci.snd.bgm{background:#3f7f89;border-color:#9dc5cc}
 .tl2 .ci.snd.na{background:#5b3fa3;border-color:#bba5ee}
 .tl2 .ci.snd .cl{color:#fff;text-shadow:0 0 3px rgba(0,0,0,.8)}
 /* ゲインライン・フェードのハンドル */
@@ -817,7 +818,7 @@ button.mxslot{border:0;color:var(--tx);font:inherit;font-size:10px;text-align:le
 .atl{flex:1;display:flex;flex-direction:column;min-height:0;min-width:0;background:var(--bg0)}
 .atl-tb{height:42px;flex:none;display:flex;align-items:center;gap:8px;padding:0 10px;background:var(--bg1);border-bottom:1px solid var(--dv);white-space:nowrap;overflow:hidden}
 .atl-g{display:flex;align-items:center;gap:2px;padding-right:8px;border-right:1px solid var(--dv)}
-.atl-time{height:30px;flex:none;display:flex;align-items:center;gap:8px;padding:0 10px;background:#111;border:1px solid transparent;border-radius:3px;color:#e8e8e8;font:600 16px/1 ui-monospace,"SF Mono","DejaVu Sans Mono",Menlo,monospace;letter-spacing:.03em;cursor:pointer}
+.atl-time{height:30px;flex:none;display:flex;align-items:center;gap:8px;padding:0 10px;background:#111;border:1px solid var(--bd);border-radius:3px;color:#e8e8e8;font:600 16px/1 ui-monospace,"SF Mono","DejaVu Sans Mono",Menlo,monospace;letter-spacing:.03em;cursor:pointer}
 .atl-time small{font-size:10px;color:var(--mu)}
 .atl-tb .mxauto{width:auto}
 .atl-tb .atl-snapto{width:auto}
@@ -864,7 +865,7 @@ button.mxslot{border:0;color:var(--tx);font:inherit;font-size:10px;text-align:le
 .atl-c{position:absolute;top:1px;bottom:1px;box-sizing:border-box;border:1px solid rgba(255,255,255,.22);border-radius:3px;overflow:hidden;z-index:2}
 .atl-c.on{border-color:var(--ac);box-shadow:inset 0 0 0 1px var(--ac)}
 .atl-ch{height:16px;padding:0 6px;font-size:10px;font-weight:600;color:#111;display:flex;align-items:center;white-space:nowrap;overflow:hidden}
-.atl-c.wave .atl-ch{background:#cfe9ff}.atl-c.bgm .atl-ch{background:#c4f5e4}.atl-c.na .atl-ch{background:#e4dafc}
+.atl-c.wave .atl-ch{background:#d8ecef}.atl-c.bgm .atl-ch{background:#cfe4e7}.atl-c.na .atl-ch{background:#e4dafc}
 .atl-c.on .atl-ch{background:var(--ac);color:#fff}
 .atl-ch{cursor:grab}
 .atl-ed{position:absolute;top:0;bottom:0;width:6px;z-index:4;cursor:ew-resize}
@@ -1010,7 +1011,7 @@ a.b{text-decoration:none;display:inline-flex;align-items:center}
 .lbr:hover{background:var(--bg3,rgba(255,255,255,.06))}
 .lbi{flex:none;width:34px;height:34px;border-radius:6px;display:grid;place-items:center;background:#3a4a5a;color:#dfe8f2}
 .lbi.lbim{background:var(--bg2);overflow:hidden}.lbi.lbim img{width:100%;height:100%;object-fit:cover;display:block}
-.lbi.k-audioF{background:#2f6b45;color:#c8f0d4}.lbi.k-image{background:#6b5a2f;color:#f4e6c2}.lbi.k-film{background:#2f4a6b;color:#c8dcf4}
+.lbi.k-audioF{background:#2f5f66;color:#cfe4e7}.lbi.k-image{background:#6b5a2f;color:#f4e6c2}.lbi.k-film{background:#2f4a6b;color:#c8dcf4}
 .lbn{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
 .lbn b{font-weight:500;font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .lbn .mu{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -1222,6 +1223,226 @@ a.b{text-decoration:none;display:inline-flex;align-items:center}
 .selin{margin-left:12px;border-left:2px solid var(--ac)}
 .seldrop{padding:6px 12px 10px 14px;font-size:11px;color:var(--mu)}
 .fd-cic2{color:var(--tx2);display:grid;place-items:center}
+/* ボタンの角丸をなくしている。元に戻すときは --rBtn を削除する（またはこの段落を削除する） */
+:root{--rBtn:0}
+.b,.b.sec,.ib,.stp button,.ms button,.seg,.seg .b{border-radius:var(--rBtn)!important}
+/* ウィンドウ（ダイアログ・メニュー）の縁取り：ボタンと同じくはっきりした縁にする */
+.dlg,.dd{border-color:var(--bd)!important}
+
+/* ===== テーマ（環境設定 → 一般 → テーマ。html の data-skin。default は上のままの見た目） =====
+   アクセントカラーが「標準」（data-accent="blue"）のときだけ、テーマの色に変える */
+/* --- モダン（Adobe 風） --- */
+:root[data-skin="adobe"]{--rBtn:4px;--rIn:4px}
+:root[data-skin="adobe"][data-theme="dark"]{--bg0:#1b1b1b;--bg1:#1e1e1e;--bg2:#2c2c2c;--bg3:#323232;--bg4:#3e3e3e;--ln:#111;--dv:#3a3a3a;--bd:#5a5a5a;--bdh:#7a7a7a;--bdb:#4a4a4a;--bdbh:#6a6a6a;--bd2:#787878}
+:root[data-skin="adobe"][data-theme="light"]{--bg0:#fff;--bg1:#f8f8f8;--bg2:#efefef;--bg3:#e8e8e8;--bg4:#dadada;--ln:#d5d5d5;--dv:#e1e1e1;--bd:#b3b3b3;--bdh:#8e8e8e;--bdb:#cacaca;--bdbh:#b3b3b3;--bd2:#8e8e8e}
+:root[data-skin="adobe"][data-theme="dark"][data-accent="blue"]{--ac:#378ef0;--ach:#4b9cf5}
+:root[data-skin="adobe"][data-theme="light"][data-accent="blue"]{--ac:#1473e6;--ach:#0d66d0}
+:root[data-skin="adobe"] body{font-family:'Adobe Clean','Source Sans 3','Noto Sans JP',sans-serif}
+:root[data-skin="adobe"] .b.pri,:root[data-skin="adobe"] .b.sec{border-radius:16px!important}
+:root[data-skin="adobe"] .dlg{border-radius:4px}
+/* --- レトロ（Windows 95/98 風。ボタン・入力欄・スクロールバー・スライダーは 98.css（skin98.css）を使う。
+   ここでは、98.css にない部品（パネル・ダイアログ・メニュー・タブ・チェックボックスなど）を、98.css と同じ線と色で描く --- */
+:root[data-skin="win95"]{color-scheme:light;--rBtn:0;--rIn:0;
+  --bg0:#ffffff;--bg1:#c0c0c0;--bg2:#c0c0c0;--bg3:#d4d0c8;--bg4:#dfdfdf;--ln:#808080;--dv:#808080;
+  --bd:#808080;--bdh:#404040;--bdb:#808080;--bdbh:#404040;--tr:#a0a0a0;--bd2:#404040;
+  --tx:#222;--tx2:#222;--mu:#404040;--wt:#000;--inv:#fff;--chip:#c0c0c0;--page:#008080;--lane:#b4b4b4;--monbg:#808080;--shadow:none;--lkh:rgba(0,0,128,.12);
+  --w98raised:inset -1px -1px #0a0a0a,inset 1px 1px #fff,inset -2px -2px grey,inset 2px 2px #dfdfdf;
+  --w98sunken:inset -1px -1px #fff,inset 1px 1px #0a0a0a,inset -2px -2px #dfdfdf,inset 2px 2px grey;
+  --w98window:inset -1px -1px #0a0a0a,inset 1px 1px #dfdfdf,inset -2px -2px grey,inset 2px 2px #fff;
+  --w98field:inset -1px -1px #fff,inset 1px 1px grey,inset -2px -2px #dfdfdf,inset 2px 2px #0a0a0a;
+  --w98title:linear-gradient(90deg,navy,#1084d0)}
+:root[data-skin="win95"][data-accent="blue"]{--ac:#000080;--ach:#0000a8}
+:root[data-skin="win95"] body{font-family:"Pixelated MS Sans Serif","MS UI Gothic","Meiryo UI",Tahoma,sans-serif;-webkit-font-smoothing:none}
+/* 押している状態・選んでいる状態は、98.css の押したボタンと同じへこみ */
+:root[data-skin="win95"] .b.on,:root[data-skin="win95"] .seg>.b.on{box-shadow:var(--w98sunken);background:#c0c0c0;color:#000;border:0}
+:root[data-skin="win95"] .b,:root[data-skin="win95"] .ib,:root[data-skin="win95"] .stp button,:root[data-skin="win95"] .ms button{color:#222}
+:root[data-skin="win95"] .b.pri{background:silver;color:#222;font-weight:700}
+/* 入力欄の形をした部品（選ぶ欄など）は、98.css の入力欄と同じ白いへこみ */
+:root[data-skin="win95"] .inp,:root[data-skin="win95"] .spk{background:#fff;color:#222;border:0;box-shadow:var(--w98field)}
+:root[data-skin="win95"] .spk:hover{background:#fff}
+/* チェックボックス：98.css の線とチェックの印 */
+:root[data-skin="win95"] input[type=checkbox]{-webkit-appearance:none;appearance:none;width:13px;height:13px;margin:0;border:0;border-radius:0;background:#fff no-repeat center;box-shadow:var(--w98field);flex:none}
+:root[data-skin="win95"] input[type=checkbox]:checked{background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg width='7' height='7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M7 0H6v1H5v1H4v1H3v1H2V3H1V2H0v3h1v1h1v1h1V6h1V5h1V4h1V3h1V0z' fill='%23000'/%3E%3C/svg%3E")}
+:root[data-skin="win95"] input[type=checkbox]:disabled{background-color:silver}
+:root[data-skin="win95"] input[type=checkbox]:focus-visible{outline:1px dotted #000;outline-offset:2px}
+/* パネルとダイアログは、98.css のウィンドウの枠 */
+:root[data-skin="win95"] .pn,:root[data-skin="win95"] .pc{box-shadow:var(--w98window)}
+:root[data-skin="win95"] .ph{background:silver;border-bottom:1px solid grey;box-shadow:0 1px 0 #fff}
+:root[data-skin="win95"] .dlg{background:silver;border:0!important;border-radius:0;padding:3px 3px 12px;box-shadow:var(--w98window),2px 2px 0 rgba(0,0,0,.25)}
+:root[data-skin="win95"] .dlg>h2,:root[data-skin="win95"] .dlg>.ph2{background:var(--w98title);color:#fff;margin:0 0 12px;padding:3px 3px 3px 6px;min-height:22px;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:space-between;gap:8px}
+:root[data-skin="win95"] .dlg>.ph2 h2{background:none;color:#fff;margin:0;padding:0;font-size:12px;font-weight:700}
+:root[data-skin="win95"] .dlg>.ph2 .b{height:18px;padding:0 8px;font-size:11px}
+/* 閉じるボタンは、98.css のタイトルバーの × */
+:root[data-skin="win95"] .dlg>.ph2 .b[data-a=dlgNo],:root[data-skin="win95"] .dlg>.ph2 .b[data-a=impNo]{width:16px;min-width:16px;height:14px;padding:0;font-size:0;color:transparent;background:silver url("data:image/svg+xml;charset=utf-8,%3Csvg width='8' height='7' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M0 0h2v1h1v1h2V1h1V0h2v1H7v1H6v1H5v1h1v1h1v1h1v1H6V6H5V5H3v1H2v1H0V6h1V5h1V4h1V3H2V2H1V1H0V0z' fill='%23000'/%3E%3C/svg%3E") no-repeat center}
+:root[data-skin="win95"] .dlg>:not(h2):not(.ph2){margin-left:9px;margin-right:9px}
+/* メニュー：ウィンドウの枠、選んでいる項目は紺 */
+:root[data-skin="win95"] .dd,:root[data-skin="win95"] .spkpop,:root[data-skin="win95"] #cx,:root[data-skin="win95"] .cpkpop{background:silver;border:0!important;border-radius:0;padding:3px;box-shadow:var(--w98window),2px 2px 0 rgba(0,0,0,.25)}
+:root[data-skin="win95"] .it{border-radius:0}:root[data-skin="win95"] .it:hover:not(:disabled),:root[data-skin="win95"] .it:focus-visible{background:navy;color:#fff}:root[data-skin="win95"] .it:hover .sc{color:#fff}
+:root[data-skin="win95"] .spkpop .spki:hover,:root[data-skin="win95"] .spkpop .spki.on{background:navy;color:#fff}
+/* 上部バー：98.css のタイトルバー */
+:root[data-skin="win95"] #top{background:var(--w98title);color:#fff;border-bottom:0}
+:root[data-skin="win95"] #top,:root[data-skin="win95"] #top *:not(.av span){color:#fff}
+:root[data-skin="win95"] #mb>button{border-radius:0;color:#fff}:root[data-skin="win95"] #mb>button:hover,:root[data-skin="win95"] #mb>button[aria-expanded=true]{background:transparent;box-shadow:inset -1px -1px rgba(0,0,0,.5),inset 1px 1px rgba(255,255,255,.7)}
+:root[data-skin="win95"] #top .pjn,:root[data-skin="win95"] #top .pthome{border-radius:0}:root[data-skin="win95"] #top .pthome:hover{background:transparent;box-shadow:inset -1px -1px rgba(0,0,0,.5),inset 1px 1px rgba(255,255,255,.7)}
+/* 下のページの切り替え：98.css のタブ */
+:root[data-skin="win95"] #pages{background:silver;border-top:0;padding:4px 6px 0;gap:0;align-items:flex-end}
+:root[data-skin="win95"] #pages button{height:30px;color:#222;background:silver;box-shadow:inset -1px 0 #0a0a0a,inset 1px 1px #dfdfdf,inset -2px 0 grey,inset 2px 2px #fff;border-radius:3px 3px 0 0;margin-top:4px}
+:root[data-skin="win95"] #pages button[aria-current=page]{height:34px;margin:0 -2px;z-index:1;font-weight:700;color:#000}
+:root[data-skin="win95"] #pages button[aria-current=page]::before{display:none}
+/* 新規プロジェクト：98.css のウィンドウ（上にタイトルバー）、カードは立体のボタン、タブは 98.css のタブ */
+:root[data-skin="win95"] .dlg.npd{position:relative;padding:25px 3px 3px}
+:root[data-skin="win95"] .dlg.npd>.npl,:root[data-skin="win95"] .dlg.npd>.npr{margin:0}
+:root[data-skin="win95"] .npl h2{position:absolute;left:3px;right:3px;top:3px;height:20px;margin:0;padding:0 6px;display:flex;align-items:center;background:var(--w98title);color:#fff;font-size:12px;font-weight:700}
+:root[data-skin="win95"] .npl{padding:12px 12px 0}
+:root[data-skin="win95"] .nptab{border-bottom:0;gap:0;margin-bottom:0;align-items:flex-end;position:relative;z-index:1}
+:root[data-skin="win95"] .nptab button{border:0;border-radius:3px 3px 0 0;background:silver;color:#222;font-weight:400;padding:4px 10px;margin-top:3px;box-shadow:inset -1px 0 #0a0a0a,inset 1px 1px #dfdfdf,inset -2px 0 grey,inset 2px 2px #fff}
+:root[data-skin="win95"] .nptab button[aria-selected="true"]{margin:0 -2px;padding-bottom:6px;font-weight:400;color:#222}
+:root[data-skin="win95"] .npg{background:silver;box-shadow:var(--w98window);padding:10px;margin-bottom:10px}
+:root[data-skin="win95"] .npc{border:0;border-radius:0;background:silver;box-shadow:var(--w98raised);color:#222}
+:root[data-skin="win95"] .npc:hover{background:silver;box-shadow:var(--w98raised)}
+:root[data-skin="win95"] .npc:active,:root[data-skin="win95"] .npc.on{box-shadow:var(--w98sunken);background:silver}
+:root[data-skin="win95"] .npc.on b{background:navy;color:#fff;padding:0 3px}
+:root[data-skin="win95"] .npc:focus-visible{outline:1px dotted #000;outline-offset:-5px}
+:root[data-skin="win95"] .npc .npp{color:#222}:root[data-skin="win95"] .npc.on .npp{color:navy}
+:root[data-skin="win95"] .npc .npth{border-radius:0;background:#fff;box-shadow:var(--w98field)}
+:root[data-skin="win95"] .npr{background:silver;border-left:0;box-shadow:inset 1px 0 grey,inset 2px 0 #fff}
+:root[data-skin="win95"] .npr h3{color:#222;letter-spacing:0;font-weight:700}
+:root[data-skin="win95"] .npo button{border-radius:0;background:silver;color:#222;box-shadow:var(--w98raised)}
+:root[data-skin="win95"] .npo button.on{background:silver;color:navy;box-shadow:var(--w98sunken)}
+/* 動き：Windows 95/98 のように、画面や部品はすぐに切り替える（ふわっと出る・浮き上がる動きはなし）。
+   メニューと選ぶ欄だけは、Windows 98 のように上から段々に開く */
+:root[data-skin="win95"] *,:root[data-skin="win95"] *::before,:root[data-skin="win95"] *::after{animation:none!important;transition:none!important}
+:root[data-skin="win95"]::view-transition-old(root),:root[data-skin="win95"]::view-transition-new(root){animation:none!important}
+:root[data-skin="win95"] .npc:hover,:root[data-skin="win95"] .npc:active,:root[data-skin="win95"] .b:active,:root[data-skin="win95"] .ib:active{transform:none!important}
+:root[data-skin="win95"] .dd:not([hidden]),:root[data-skin="win95"] .spkpop,:root[data-skin="win95"] #cx{animation:w98menu .16s steps(4,end)!important}
+@keyframes w98menu{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@media (prefers-reduced-motion:reduce){:root[data-skin="win95"] .dd:not([hidden]),:root[data-skin="win95"] .spkpop,:root[data-skin="win95"] #cx{animation:none!important}}
+/* --- ガラス（Apple の「Liquid Glass を採用」に沿う）
+   ・ガラスはナビゲーションの層（ツールバーの項目のまとまり・サイドバー・タブバー・メニュー・ポップオーバー・シート）だけに使う。コンテンツ（プレビュー・タイムライン）は不透明のまま
+   ・ガラスの上にガラスを重ねない（パネルの中のボタンや入力欄は、ぼかしのない塗りにする）
+   ・角は入れ子で同心にする（サイドバー 18px − 余白 8px ＝ 中の部品 10px、メニュー 14px − 5px ＝ 項目 9px）。操作部品は丸みの強いカプセル形
+   ・色（アクセント）は主要な操作だけに使う
+   ・「透明度を下げる」「コントラストを上げる」「視差効果を減らす」の設定に合わせる --- */
+:root[data-skin="mac"]{--rBtn:999px;--rIn:10px;--spring:cubic-bezier(.2,.9,.3,1.12)}
+:root[data-skin="mac"][data-theme="light"]{--bg0:#ffffff;--bg1:rgba(250,250,252,.62);--bg2:rgba(120,120,128,.12);--bg3:rgba(120,120,128,.18);--bg4:rgba(120,120,128,.24);
+  --ln:transparent;--dv:rgba(0,0,0,.08);--bd:rgba(0,0,0,.1);--bdh:rgba(0,0,0,.18);--bdb:rgba(0,0,0,.06);--bdbh:rgba(0,0,0,.14);--tr:rgba(0,0,0,.1);--bd2:rgba(0,0,0,.28);
+  --lane:rgba(0,0,0,.025);--chip:rgba(120,120,128,.12);--shadow:0 18px 50px rgba(0,0,0,.16),0 2px 6px rgba(0,0,0,.06);
+  --wall:linear-gradient(160deg,#e6ecf5 0%,#efeaf3 55%,#f3ece6 100%);--content:#ffffff;--gl:rgba(255,255,255,.58);--glSheet:rgba(248,248,250,.86);--glSel:rgba(255,255,255,.95);--glSolid:#f4f4f6;
+  --glEdge:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(255,255,255,.25),inset 0 0 0 .5px rgba(255,255,255,.6),0 0 0 .5px rgba(0,0,0,.08),0 8px 30px rgba(0,0,0,.1);
+  --glShine:linear-gradient(180deg,rgba(255,255,255,.45),rgba(255,255,255,0) 45%)}
+:root[data-skin="mac"][data-theme="dark"]{--bg0:#1e1e20;--bg1:rgba(44,44,48,.58);--bg2:rgba(255,255,255,.08);--bg3:rgba(255,255,255,.13);--bg4:rgba(255,255,255,.19);
+  --ln:transparent;--dv:rgba(255,255,255,.08);--bd:rgba(255,255,255,.12);--bdh:rgba(255,255,255,.22);--bdb:rgba(255,255,255,.08);--bdbh:rgba(255,255,255,.18);--tr:rgba(255,255,255,.1);--bd2:rgba(255,255,255,.3);
+  --lane:rgba(255,255,255,.03);--chip:rgba(255,255,255,.08);--shadow:0 20px 56px rgba(0,0,0,.55),0 2px 8px rgba(0,0,0,.3);
+  --wall:linear-gradient(160deg,#20242c 0%,#262229 55%,#28241f 100%);--content:#1b1b1d;--gl:rgba(50,50,56,.55);--glSheet:rgba(40,40,44,.9);--glSel:rgba(255,255,255,.2);--glSolid:#2a2a2e;
+  --glEdge:inset 0 1px 0 rgba(255,255,255,.2),inset 0 -1px 0 rgba(255,255,255,.05),inset 0 0 0 .5px rgba(255,255,255,.12),0 0 0 .5px rgba(0,0,0,.5),0 10px 34px rgba(0,0,0,.45);
+  --glShine:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,0) 45%)}
+:root[data-skin="mac"][data-theme="dark"][data-accent="blue"]{--ac:#0a84ff;--ach:#409cff}
+:root[data-skin="mac"][data-theme="light"][data-accent="blue"]{--ac:#007aff;--ach:#0a6fe0}
+:root[data-skin="mac"] body{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text','Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;background:var(--wall)}
+:root[data-skin="mac"] #app{background:var(--wall);gap:0}
+/* ガラスの素材：半透明＋背景のぼかしと彩度＋上辺の光（スペキュラー）＋縁の光 */
+:root[data-skin="mac"] #top .pthome,:root[data-skin="mac"] #mb,:root[data-skin="mac"] #top .pjn,:root[data-skin="mac"] #top .av,:root[data-skin="mac"] .pn,:root[data-skin="mac"] #pages,:root[data-skin="mac"] .dd,:root[data-skin="mac"] .spkpop,:root[data-skin="mac"] #cx,:root[data-skin="mac"] .cpkpop{background-color:var(--gl);background-image:var(--glShine);-webkit-backdrop-filter:blur(24px) saturate(190%);backdrop-filter:blur(24px) saturate(190%);box-shadow:var(--glEdge);border:0}
+/* ツールバー：帯の背景はなくし、項目のまとまりごとにカプセルのガラスで浮かせる */
+:root[data-skin="mac"] #top{background:transparent;border:0;height:54px;padding:0 12px;gap:10px}
+:root[data-skin="mac"] #top .pthome{width:34px;height:34px;margin:0;border-radius:50%}
+:root[data-skin="mac"] #mb{height:34px;padding:0 4px;border-radius:999px;gap:0}
+:root[data-skin="mac"] #mb>button{height:26px;padding:0 12px;border-radius:999px}
+:root[data-skin="mac"] #top .pjn{height:34px;padding:0 16px;border-radius:999px}
+:root[data-skin="mac"] #top .av{padding:4px;border-radius:999px}:root[data-skin="mac"] .av span{box-shadow:none}
+/* サイドバー（素材・インスペクタ）：ウィンドウの端から浮かせたガラス。中央のコンテンツは不透明 */
+:root[data-skin="mac"] #page{background:transparent;gap:8px;padding:0 8px}
+:root[data-skin="mac"] .pn{border-radius:18px;overflow:hidden}
+:root[data-skin="mac"] .pc{background:var(--content);border-radius:12px;overflow:hidden;box-shadow:0 0 0 .5px var(--dv)}
+:root[data-skin="mac"] .pn .ph{background:transparent;border-bottom:0;font-weight:600}
+:root[data-skin="mac"] .pc .ph{background:var(--content)}
+/* スクロールの端の効果：見出しの下に流れ込む内容をぼかすように薄くする */
+:root[data-skin="mac"] .pn .scroll{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10px);mask-image:linear-gradient(to bottom,transparent 0,#000 10px)}
+/* タブバー（ページの切り替え）：下に浮かぶカプセル。選んでいるページは明るいカプセル */
+:root[data-skin="mac"] #pages{height:44px;margin:8px auto 10px;padding:4px;border-radius:999px;width:min(820px,calc(100% - 16px));gap:2px}
+:root[data-skin="mac"] #pages button{border-radius:999px;transition:background .25s var(--spring),color .2s}
+:root[data-skin="mac"] #pages button[aria-current=page]{background:var(--glSel);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+:root[data-skin="mac"] #pages button[aria-current=page]::before{display:none}
+/* メニュー・ポップオーバー：角は 14px、項目は同心の 9px。ボタンから広がるように出す */
+:root[data-skin="mac"] .dd,:root[data-skin="mac"] .spkpop,:root[data-skin="mac"] #cx,:root[data-skin="mac"] .cpkpop{border-radius:14px;padding:5px}
+:root[data-skin="mac"] .it{border-radius:9px;height:32px}:root[data-skin="mac"] .spkpop .spki{border-radius:9px}
+:root[data-skin="mac"] .dd:not([hidden]),:root[data-skin="mac"] .spkpop,:root[data-skin="mac"] #cx,:root[data-skin="mac"] .cpkpop{animation:lgMorph .34s var(--spring)}
+@keyframes lgMorph{from{opacity:0;transform:scale(.86);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+/* シート（ダイアログ）：角を大きく。作業に集中できるよう、ほかより不透明にする */
+:root[data-skin="mac"] .dlg{border-radius:26px;border:0;background-color:var(--glSheet);background-image:var(--glShine);-webkit-backdrop-filter:blur(40px) saturate(180%);backdrop-filter:blur(40px) saturate(180%);box-shadow:var(--glEdge),var(--shadow)}
+/* 操作部品：ガラスの上なのでぼかしは使わず、塗りだけ。押すと少し縮んで応える */
+:root[data-skin="mac"] .b,:root[data-skin="mac"] .ib,:root[data-skin="mac"] .spk{border-color:transparent;transition:transform .25s var(--spring),background .15s}
+:root[data-skin="mac"] .b:active,:root[data-skin="mac"] .ib:active{transform:scale(.95)}
+:root[data-skin="mac"] .seg{background:var(--bg2);border-radius:999px;padding:2px}:root[data-skin="mac"] .seg>.b{background:transparent;border:0;margin:0!important}
+:root[data-skin="mac"] .seg>.b.on{background:var(--glSel);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+:root[data-skin="mac"] .b.pri{background:var(--ac);border-color:transparent;color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+/* スライダー：つまみはカプセル。操作している間はガラスのように大きく透ける */
+:root[data-skin="mac"] input.rg::-webkit-slider-thumb{width:22px;height:14px;border-radius:999px;background:#fff;border:0;box-shadow:0 1px 3px rgba(0,0,0,.3),0 0 0 .5px rgba(0,0,0,.08);transition:transform .25s var(--spring),background .2s}
+:root[data-skin="mac"] input.rg:active::-webkit-slider-thumb{transform:scale(1.5);background:rgba(255,255,255,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 0 0 .5px rgba(255,255,255,.6),0 4px 12px rgba(0,0,0,.25)}
+/* アクセシビリティの設定 */
+@media (prefers-reduced-transparency:reduce){:root[data-skin="mac"] #top .pthome,:root[data-skin="mac"] #mb,:root[data-skin="mac"] #top .pjn,:root[data-skin="mac"] #top .av,:root[data-skin="mac"] .pn,:root[data-skin="mac"] #pages,:root[data-skin="mac"] .dd,:root[data-skin="mac"] .spkpop,:root[data-skin="mac"] #cx,:root[data-skin="mac"] .cpkpop,:root[data-skin="mac"] .dlg{background-color:var(--glSolid);background-image:none;-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-contrast:more){:root[data-skin="mac"] #top .pthome,:root[data-skin="mac"] #mb,:root[data-skin="mac"] #top .pjn,:root[data-skin="mac"] #top .av,:root[data-skin="mac"] .pn,:root[data-skin="mac"] #pages,:root[data-skin="mac"] .dd,:root[data-skin="mac"] .spkpop,:root[data-skin="mac"] #cx,:root[data-skin="mac"] .cpkpop,:root[data-skin="mac"] .dlg{background-color:var(--glSolid);background-image:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px var(--tx2)}:root[data-skin="mac"] .pc{box-shadow:0 0 0 1px var(--tx2)}}
+@media (prefers-reduced-motion:reduce){:root[data-skin="mac"] .dd:not([hidden]),:root[data-skin="mac"] .spkpop,:root[data-skin="mac"] #cx,:root[data-skin="mac"] .cpkpop{animation:none}:root[data-skin="mac"] .b:active,:root[data-skin="mac"] .ib:active,:root[data-skin="mac"] input.rg:active::-webkit-slider-thumb{transform:none}}
+/* ガラス：スマホ（iPhone の Liquid Glass に合わせる。コンテンツは端まで、操作の部品だけが浮かぶガラス） */
+:root.phone[data-skin="mac"] #page{padding:0;gap:0}
+:root.phone[data-skin="mac"] #page>.pc,:root.phone[data-skin="mac"] #page>.pn{border-radius:0;box-shadow:none}
+:root.phone[data-skin="mac"] #page>.pn:not(.ph-sheet){background:var(--content);-webkit-backdrop-filter:none;backdrop-filter:none}
+:root.phone[data-skin="mac"] #top{height:56px;padding:0 10px;gap:8px}
+:root.phone[data-skin="mac"] #top .phi{width:40px;height:40px;border-radius:50%;color:var(--tx)}
+:root.phone[data-skin="mac"] #top .pjn{height:40px;padding:0 16px}
+:root.phone[data-skin="mac"] .phx{height:40px;padding:0 18px;border-radius:999px}
+:root.phone[data-skin="mac"] #top .phi,:root.phone[data-skin="mac"] #phtb,:root.phone[data-skin="mac"] #page>.pn.ph-sheet,:root.phone[data-skin="mac"] #dd.phm,:root.phone[data-skin="mac"] #phb{background-color:var(--gl);background-image:var(--glShine);-webkit-backdrop-filter:blur(24px) saturate(190%);backdrop-filter:blur(24px) saturate(190%);box-shadow:var(--glEdge);border:0}
+/* 下の道具バー：画面の端から浮かぶカプセル（ホームインジケーターの分だけ上げる） */
+:root.phone[data-skin="mac"] #phtb{height:62px;margin:6px 10px calc(8px + env(safe-area-inset-bottom));padding:4px;border-radius:999px;gap:2px}
+:root.phone[data-skin="mac"] .pht{margin:0;border-radius:999px;min-width:64px;transition:background .25s var(--spring),transform .25s var(--spring)}
+:root.phone[data-skin="mac"] .pht:active{transform:scale(.94)}
+:root.phone[data-skin="mac"] .pht.on{background:var(--glSel);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+:root.phone[data-skin="mac"] .phbk{border-right:0;border-radius:50%;margin:4px}
+/* 下から出るシート：画面の端から離し、角を大きくして、後ろのコンテンツがのぞくようにする */
+:root.phone[data-skin="mac"] #phdim{background:rgba(0,0,0,.2)}
+:root.phone[data-skin="mac"] #page>.pn.ph-sheet{left:8px;right:8px;bottom:calc(80px + env(safe-area-inset-bottom));border-radius:30px;background-color:var(--glSheet);-webkit-backdrop-filter:blur(40px) saturate(180%);backdrop-filter:blur(40px) saturate(180%);box-shadow:var(--glEdge),var(--shadow)}
+:root.phone[data-skin="mac"] .phsh .grab{background:var(--bd2);opacity:.5}
+/* パネルの切り替え：カプセルの切り替え */
+:root.phone[data-skin="mac"] #phb{margin:6px 10px;padding:3px;border-radius:999px;gap:2px}
+:root.phone[data-skin="mac"] #phb button{height:34px;border-radius:999px;padding:0 14px}
+:root.phone[data-skin="mac"] #phb button[aria-selected=true]{background:var(--glSel);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+:root.phone[data-skin="mac"] #phb button[aria-selected=true]::after{display:none}
+/* ☰ のメニュー */
+:root.phone[data-skin="mac"] #dd.phm{border-radius:22px;padding:6px}:root.phone[data-skin="mac"] #dd.phm .it{border-radius:16px}
+/* 編集ページの再生の帯：線をなくして、コンテンツになじませる */
+:root.phone[data-skin="mac"] #page.ph-edit .tp{background:var(--content);border-top:0;border-bottom:0!important}
+:root.phone[data-skin="mac"] #page.ph-edit .tp .phi{border-radius:50%}
+:root.phone[data-skin="mac"] .dlg{border-radius:30px}
+@media (prefers-reduced-transparency:reduce){:root.phone[data-skin="mac"] #top .phi,:root.phone[data-skin="mac"] #phtb,:root.phone[data-skin="mac"] #page>.pn.ph-sheet,:root.phone[data-skin="mac"] #dd.phm,:root.phone[data-skin="mac"] #phb{background-color:var(--glSolid);background-image:none;-webkit-backdrop-filter:none;backdrop-filter:none}:root.phone[data-skin="mac"] #page>.pn.ph-sheet{background-color:var(--glSolid);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media (prefers-contrast:more){:root.phone[data-skin="mac"] #top .phi,:root.phone[data-skin="mac"] #phtb,:root.phone[data-skin="mac"] #page>.pn.ph-sheet,:root.phone[data-skin="mac"] #dd.phm,:root.phone[data-skin="mac"] #phb,:root.phone[data-skin="mac"] #page>.pn.ph-sheet{background-color:var(--glSolid);background-image:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:inset 0 0 0 1px var(--tx2)}}
+@media (prefers-reduced-motion:reduce){:root.phone[data-skin="mac"] .pht:active{transform:none}}
+/* --- ハイコントラスト（明るさの設定にかかわらず、黒の背景に白い文字と線） --- */
+:root[data-skin="hc"]{color-scheme:dark;--rBtn:0;--rIn:0;
+  --bg0:#000;--bg1:#000;--bg2:#000;--bg3:#1a1a1a;--bg4:#333;--ln:#fff;--dv:#fff;
+  --bd:#fff;--bdh:#ffff00;--bdb:#fff;--bdbh:#ffff00;--tr:#fff;--bd2:#fff;
+  --tx:#fff;--tx2:#fff;--mu:#e6e6e6;--wt:#fff;--inv:#000;--chip:#000;--page:#000;--lane:#000;--monbg:#000;--shadow:none;--lkh:rgba(255,255,0,.2)}
+:root[data-skin="hc"][data-accent="blue"]{--ac:#ffff00;--ach:#ffff66}
+:root[data-skin="hc"] .b.on,:root[data-skin="hc"] .b.pri,:root[data-skin="hc"] .sw.on{color:#000!important}
+:root[data-skin="hc"] .b,:root[data-skin="hc"] .ib,:root[data-skin="hc"] .spk,:root[data-skin="hc"] .inp{border-width:2px}
+:root[data-skin="hc"] :focus-visible{outline:3px solid #00ffff!important;outline-offset:1px}
+:root[data-skin="hc"] a{color:#00ffff}
+/* 環境設定：テーマの見本 */
+.skg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.prow.skrow{grid-template-columns:1fr;gap:8px}
+.skc{display:flex;flex-direction:column;gap:6px;padding:6px;border:2px solid transparent;border-radius:0;background:none;color:var(--tx);cursor:pointer;text-align:left}
+.skc:hover{background:var(--bg3)}.skc.on{border-color:var(--ac)}
+.skm{display:flex;flex-direction:column;gap:1px;height:84px;border-radius:0;overflow:hidden;box-shadow:0 0 0 1px rgba(128,128,128,.35)}
+.skt{height:14px;flex:none;display:flex;align-items:center;padding:0 6px;font-size:8px;font-weight:600}
+.skb{flex:1;display:flex;gap:1px;min-height:0}
+.sks{width:34%;display:flex;flex-direction:column;gap:5px;padding:7px 6px}.sks i{display:block;height:3px;border-radius:2px;opacity:.45}.sks i:nth-child(2){width:70%}.sks i:nth-child(3){width:50%}
+.skr{flex:1;display:flex;flex-wrap:wrap;align-content:flex-start;gap:5px;padding:7px}
+.skbt{width:34px;height:12px;box-sizing:border-box}.skbt.pri{width:26px}
+.skl{flex-basis:100%;height:16px;padding:3px}.skl span{display:block;width:60%;height:100%}
+.skn{font-size:12px;font-weight:500}
+.skm.gl{gap:3px;padding:3px}.skm.gl>span,.skm.gl .skb>span{border-radius:6px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}.skm.gl .skb{gap:3px}
+/* ハイコントラスト：アクセントカラー（黄）で塗った所の文字は黒にする */
+:root[data-skin="hc"] .apadd,:root[data-skin="hc"] .apchip.on,:root[data-skin="hc"] .apib.pri,:root[data-skin="hc"] .atl-c.on .atl-ch,:root[data-skin="hc"] .b.on,:root[data-skin="hc"] .ib.play.on,:root[data-skin="hc"] .ms button[aria-pressed=true],:root[data-skin="hc"] .mxs .ms button[aria-pressed=true],:root[data-skin="hc"] .npo button.on,:root[data-skin="hc"] .sgx button.on,:root[data-skin="hc"] .tb2.m[aria-pressed=true],:root[data-skin="hc"] .tlib.on,:root[data-skin="hc"] /* エフェクトをドラッグしているとき */
+.fxgh,:root[data-skin="hc"] /* 主ボタン（丸型） */
+.b.pri,:root[data-skin="hc"] html.phone .phx{color:#000!important}
 
 </style>
 <link rel="manifest" href="manifest.webmanifest">
@@ -3158,7 +3379,28 @@ const en = {
   "色の範囲": "Color range",
   "人物": "Person",
   "プレビューをクリックして色を選びます（Esc でやめる）": "Click the preview to pick a color (Esc to cancel)",
-  "選択範囲の許容量": "Selection tolerance"
+  "選択範囲の許容量": "Selection tolerance",
+  "波紋": "Ripple",
+  "色ずれ": "Chromatic aberration",
+  "振幅": "Amplitude",
+  "波長": "Wavelength",
+  "速さ": "Speed",
+  "波紋の振幅": "Ripple amplitude",
+  "波紋の波長": "Ripple wavelength",
+  "波紋の速さ": "Ripple speed",
+  "波紋の中心 X": "Ripple center X",
+  "波紋の中心 Y": "Ripple center Y",
+  "色ずれの量": "Chromatic aberration amount",
+  "色ずれの角度": "Chromatic aberration angle",
+  "画像ファイルを読み込み": "Import image file",
+  "画像・動画ファイルを読み込み": "Import image or video file",
+  "画像ファイルを選んでください": "Choose an image file",
+  "画像か動画のファイルを選んでください": "Choose an image or video file",
+  "モダン": "Modern",
+  "レトロ": "Retro",
+  "ガラス": "Glass",
+  "ハイコントラスト": "High contrast",
+  "カラーモード": "Color mode"
 };
 var LANGS$1 = [["ja", "日本語", null], ["en", "English", en]];
 var I18N = { lang: "ja", t: null };
@@ -3337,6 +3579,7 @@ function persist() {
     localStorage.setItem("matsuko.ui", JSON.stringify({ page: S.page }));
     localStorage.setItem("mtheme", S.theme);
     localStorage.setItem("maccent", S.accent);
+    localStorage.setItem("mskin", S.skin);
   } catch (e) {
   }
 }
@@ -3345,6 +3588,7 @@ function init$M() {
     page: "edit",
     theme: "system",
     accent: "blue",
+    skin: "default",
     bin: "all",
     mq: "",
     mtype: "",
@@ -3402,6 +3646,7 @@ function init$M() {
     });
     S.theme = localStorage.getItem("mtheme") || S.theme;
     S.accent = localStorage.getItem("maccent") || S.accent;
+    S.skin = localStorage.getItem("mskin") || S.skin;
   } catch (e) {
   }
   if (!D$2.pages.some(function(p) {
@@ -3409,6 +3654,7 @@ function init$M() {
   })) S.page = "edit";
   if (["light", "dark", "system"].indexOf(S.theme) < 0) S.theme = "system";
   if (["blue", "green", "orange", "purple"].indexOf(S.accent) < 0) S.accent = "blue";
+  if (["default", "adobe", "win95", "mac", "hc"].indexOf(S.skin) < 0) S.skin = "default";
 }
 const COLORS = [
   ["白", "#ffffff"],
@@ -4578,7 +4824,7 @@ function defTracks(sample) {
   return [
     { id: "V3", kind: "v", h: sample ? 24 : 40 },
     { id: "V2", kind: "v", h: sample ? 32 : 48, name: sample ? "テロップ" : "" },
-    { id: "V1", kind: "v", h: 80, name: "映像" },
+    { id: "V1", kind: "v", h: sample ? 80 : 48, name: sample ? "映像" : "" },
     { id: "A1", kind: "a", h: 48 },
     { id: "A2", kind: "a", h: 40, name: sample ? "BGM" : "" },
     { id: "A3", kind: "a", h: 40, name: sample ? "NA" : "" }
@@ -6631,6 +6877,10 @@ function probeDone(m, ok2) {
   }
   saveP();
   draw();
+  if (ok2) {
+    clearFxCache();
+    redrawProg();
+  }
 }
 function grabColor(src, w, hh) {
   try {
@@ -9181,6 +9431,13 @@ var DECO_DEF = {
   dcP: 0,
   dcF: 0,
   srA: 0,
+  rpA: 0,
+  rpL: 80,
+  rpS: 1,
+  rpX: 0,
+  rpY: 0,
+  caA: 0,
+  caD: 0,
   fdI: 0,
   fdO: 0,
   moS: 0,
@@ -9211,7 +9468,7 @@ function hasShadow(c) {
 function needsOrder(c) {
   return !!c && (!!c.slS || Object.keys(c.fxx || {}).some(function(k) {
     return k.indexOf("sel~") === 0;
-  }) || hasOver(c) || hasMask(c) || (+c.rbA || 0) >= 0.5 || (+c.lbR || 0) >= 0.5 || !!+c.rsOn || !!+c.flOn || !!+c.lpOn || !!+c.ckOn || (+c.glS || 0) > 0 || (+c.flA || 0) > 0 || !!+c.dcOn || (+c.srA || 0) > 0 || (+c.moS || 0) > 0 || !!c.icM || !!c.sgM || !!c.fcM || !!(c.fxOrder && c.fxOrder.length) || !!(c.fxx && Object.keys(c.fxx).length));
+  }) || hasOver(c) || hasMask(c) || (+c.rbA || 0) >= 0.5 || (+c.lbR || 0) >= 0.5 || !!+c.rsOn || !!+c.flOn || !!+c.lpOn || !!+c.ckOn || (+c.glS || 0) > 0 || (+c.flA || 0) > 0 || !!+c.dcOn || (+c.srA || 0) > 0 || (+c.rpA || 0) > 0 || (+c.caA || 0) > 0 || (+c.moS || 0) > 0 || !!c.icM || !!c.sgM || !!c.fcM || !!(c.fxOrder && c.fxOrder.length) || !!(c.fxx && Object.keys(c.fxx).length));
 }
 function rgb$1(hex2) {
   var m = /^#?([0-9a-f]{6})$/i.exec(hex2 || "");
@@ -9231,7 +9488,7 @@ function cached(key, make) {
   if (KEYS$2.length > 40) delete CACHE$1[KEYS$2.shift()];
   return v;
 }
-var UNITS = ["sel", "color", "fxblur", "fxmosaic", "rblur", "lblur", "mblur", "vig", "stBorder", "stGrad", "stBevel", "stCrop", "stMask", "stShadow", "rsz", "flip", "loop", "chroma", "glow", "flash", "dclip", "sharp", "mono", "icomp", "seg", "face", "fade"];
+var UNITS = ["sel", "color", "fxblur", "fxmosaic", "rblur", "lblur", "mblur", "vig", "stBorder", "stGrad", "stBevel", "stCrop", "stMask", "stShadow", "rsz", "flip", "loop", "chroma", "glow", "flash", "dclip", "sharp", "ripple", "rgbs", "mono", "icomp", "seg", "face", "fade"];
 var OVER_UNITS = { stBorder: 1, stGrad: 1, stBevel: 1 }, MASK_UNITS = { stCrop: 1, stMask: 1 };
 function styleOn(c, key) {
   return key === "stBorder" ? dv(c, "bdW") > 0 : key === "stShadow" ? dv(c, "shOp") > 0 : key === "stCrop" ? dv(c, "cpL") > 0 || dv(c, "cpR") > 0 || dv(c, "cpT") > 0 || dv(c, "cpB") > 0 : key === "stMask" ? !!dv(c, "mkS") : key === "stGrad" ? dv(c, "grOp") > 0 : key === "stBevel" ? dv(c, "bvW") > 0 : false;
@@ -9256,8 +9513,10 @@ function unitOn(c, key, colorOn) {
   if (u === "flash") return (+c.flA || 0) > 0;
   if (u === "dclip") return !!+c.dcOn;
   if (u === "sharp") return (+c.srA || 0) > 0;
+  if (u === "ripple") return (+c.rpA || 0) > 0;
+  if (u === "rgbs") return (+c.caA || 0) > 0;
   if (u === "mono") return (+c.moS || 0) > 0;
-  if (u === "icomp") return !!c.icM;
+  if (u === "icomp") return c.icM != null;
   if (u === "seg") return !!c.sgM;
   if (u === "face") return !!c.fcM;
   if (u === "fade") return (+c.fdI || 0) > 0 || (+c.fdO || 0) > 0;
@@ -10918,6 +11177,25 @@ function openPrefs(tab) {
   S.capture = null;
   renderPrefs();
 }
+var SKINS = [
+  ["default", "標準", { dark: ["#1c1c1c", "#232323", "#0d0d0d", "#5a5a5a", "#ebebeb", "#7bb1ba", 0], light: ["#f5f5f5", "#eeeeee", "#9dc5cc", "#9dc5cc", "#2c2c2c", "#7bb1ba", 0] }],
+  ["adobe", "モダン", { dark: ["#1e1e1e", "#2c2c2c", "#111111", "#4a4a4a", "#ebebeb", "#378ef0", 4], light: ["#f8f8f8", "#efefef", "#d5d5d5", "#cacaca", "#2c2c2c", "#1473e6", 4] }],
+  ["win95", "レトロ", { dark: ["#c0c0c0", "#c0c0c0", "#808080", "#808080", "#000000", "#000080", 0, 1], light: ["#c0c0c0", "#c0c0c0", "#808080", "#808080", "#000000", "#000080", 0, 1] }],
+  ["mac", "ガラス", { dark: ["rgba(36,38,48,.6)", "rgba(60,62,76,.55)", "linear-gradient(160deg,#20242c,#262229 55%,#28241f)", "rgba(255,255,255,.2)", "#ebebeb", "#0a84ff", 10, 0, 1], light: ["rgba(255,255,255,.55)", "rgba(255,255,255,.45)", "linear-gradient(160deg,#e6ecf5,#efeaf3 55%,#f3ece6)", "rgba(255,255,255,.8)", "#2c2c2c", "#007aff", 10, 0, 1] }],
+  ["hc", "ハイコントラスト", { dark: ["#000000", "#000000", "#ffffff", "#ffffff", "#ffffff", "#ffff00", 0], light: ["#000000", "#000000", "#ffffff", "#ffffff", "#ffffff", "#ffff00", 0] }]
+];
+function skinMock(c) {
+  var bg1 = c[0], bg2 = c[1], ln = c[2], bd = c[3], tx = c[4], ac = c[5], r = c[6] + "px", w95 = c[7], gl = c[8];
+  var top = w95 ? "background:linear-gradient(90deg,#000080,#1084d0);color:#fff" : "background:" + bg1 + ";color:" + tx;
+  var bt = w95 ? "background:#c0c0c0;border:1px solid;border-color:#fff #000 #000 #fff;box-shadow:inset -1px -1px #808080" : "background:" + bg2 + ";border:1px solid " + bd + ";border-radius:" + r;
+  return '<span class="skm' + (gl ? " gl" : "") + '" style="background:' + ln + '"><span class="skt" style="' + top + '">Matsuko Editor</span><span class="skb"><span class="sks" style="background:' + bg2 + '"><i style="background:' + tx + '"></i><i style="background:' + tx + '"></i><i style="background:' + tx + '"></i></span><span class="skr" style="background:' + bg1 + '"><span class="skbt" style="' + bt + '"></span><span class="skbt pri" style="background:' + ac + ";border-radius:" + r + '"></span><span class="skl" style="background:' + bg2 + '"><span style="background:' + ac + ";border-radius:" + r + '"></span></span></span></span></span>';
+}
+function skinCards() {
+  var th = document.documentElement.dataset.theme === "light" ? "light" : "dark";
+  return '<span class="skg">' + SKINS.map(function(x) {
+    return '<button class="skc sk-' + x[0] + " " + (S.skin === x[0] ? " on" : "") + '" aria-pressed="' + (S.skin === x[0]) + '"' + A("pSkin", x[0]) + ">" + skinMock(x[2][th]) + '<span class="skn">' + x[1] + "</span></button>";
+  }).join("") + "</span>";
+}
 function prefRow(label, ctl) {
   return '<div class="prow"><div><div>' + label + "</div></div><div>" + ctl + "</div></div>";
 }
@@ -10925,7 +11203,7 @@ function renderPrefs() {
   var d = document.getElementById("dlg"), t = S.ptab, body = "";
   var dv2 = devTab(t);
   if (dv2 != null) body = dv2;
-  else if (t === "general") body = "<h3>一般</h3>" + langRow() + prefRow("テーマ", '<span class="seg">' + [["light", "ライト"], ["dark", "ダーク"], ["system", "システムに合わせる"]].map(function(x) {
+  else if (t === "general") body = "<h3>一般</h3>" + langRow() + '<div class="prow skrow"><div><div>テーマ</div></div><div>' + skinCards() + "</div></div>" + prefRow("カラーモード", '<span class="seg">' + [["light", "ライト"], ["dark", "ダーク"], ["system", "システムに合わせる"]].map(function(x) {
     return btn(x[1], "pTheme", x[0], "s" + (S.theme === x[0] ? " on" : ""));
   }).join("") + "</span>") + prefRow("表示サイズ", '<span class="seg">' + [[0.9, "大"], [0.75, "デフォルト"], [0.65, "小"]].map(function(x) {
     return btn(x[1], "pUi", x[0], "s" + (PREF.ui === x[0] ? " on" : ""));
@@ -13717,6 +13995,13 @@ var FX_KF = {
   dcP: "斜めクリッピングの位置",
   dcF: "斜めクリッピングのぼかし",
   srA: "シャープの量",
+  rpA: "波紋の振幅",
+  rpL: "波紋の波長",
+  rpS: "波紋の速さ",
+  rpX: "波紋の中心 X",
+  rpY: "波紋の中心 Y",
+  caA: "色ずれの量",
+  caD: "色ずれの角度",
   moS: "単色化の強さ",
   icO: "合成の不透明度",
   bvW: "凸エッジの幅",
@@ -17075,6 +17360,42 @@ function extraUnit(buf, x, c, u, k, r, clip) {
     x.putImageData(im2, 0, 0);
     return true;
   }
+  if (u === "ripple") {
+    var A2 = dv(c, "rpA") * k;
+    if (!(A2 > 0)) return true;
+    var L = Math.max(1, dv(c, "rpL") * k), sp = +dv(c, "rpS") || 0, tt = S.t.edit - ((clip || c).start || 0), ph2 = sp * tt;
+    var cxr = w / 2 + dv(c, "rpX") / 100 * w, cyr = h2 / 2 + dv(c, "rpY") / 100 * h2;
+    var imr = x.getImageData(0, 0, w, h2), sr = new Uint8ClampedArray(imr.data), orr = imr.data;
+    for (var ry = 0; ry < h2; ry++) for (var rx = 0; rx < w; rx++) {
+      var ddx = rx + 0.5 - cxr, ddy = ry + 0.5 - cyr, dd = Math.max(1e-6, Math.hypot(ddx, ddy)), dsp = A2 * Math.sin(2 * Math.PI * (dd / L - ph2));
+      var qx = Math.round(rx - ddx / dd * dsp), qy = Math.round(ry - ddy / dd * dsp);
+      qx = qx < 0 ? 0 : qx >= w ? w - 1 : qx;
+      qy = qy < 0 ? 0 : qy >= h2 ? h2 - 1 : qy;
+      var po = (ry * w + rx) * 4, pq = (qy * w + qx) * 4;
+      orr[po] = sr[pq];
+      orr[po + 1] = sr[pq + 1];
+      orr[po + 2] = sr[pq + 2];
+      orr[po + 3] = sr[pq + 3];
+    }
+    x.putImageData(imr, 0, 0);
+    return true;
+  }
+  if (u === "rgbs") {
+    var amt2 = dv(c, "caA") * k;
+    if (!(amt2 > 0)) return true;
+    var an = dv(c, "caD") * Math.PI / 180, sx = Math.round(Math.cos(an) * amt2), sy = Math.round(Math.sin(an) * amt2);
+    if (!sx && !sy) return true;
+    var imc = x.getImageData(0, 0, w, h2), sc = new Uint8ClampedArray(imc.data), oc = imc.data, cw = function(v, n) {
+      return v < 0 ? 0 : v >= n ? n - 1 : v;
+    };
+    for (var cy2 = 0; cy2 < h2; cy2++) for (var cx2 = 0; cx2 < w; cx2++) {
+      var o2 = (cy2 * w + cx2) * 4;
+      oc[o2] = sc[(cw(cy2 - sy, h2) * w + cw(cx2 - sx, w)) * 4];
+      oc[o2 + 2] = sc[(cw(cy2 + sy, h2) * w + cw(cx2 + sx, w)) * 4 + 2];
+    }
+    x.putImageData(imc, 0, 0);
+    return true;
+  }
   if (u === "glow") {
     var st = Math.max(0, dv(c, "glS") / 100), rr = Math.max(1, dv(c, "glR") * k);
     if (!st) return true;
@@ -17278,6 +17599,8 @@ var I$1 = {
   glow: f("M12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z") + '<circle cx="12" cy="12" r="5.6" stroke-width="1.2"/><circle cx="12" cy="12" r="8.4" stroke-width=".6"/>',
   flash: f("M13.5 2 5 13.5h6L9.5 22 19 9.5h-6.2z"),
   mono: '<path d="M12 3.5s6 6.4 6 10.5a6 6 0 0 1-12 0c0-4.1 6-10.5 6-10.5z"/>' + f("M12 3.5S6 9.9 6 14a6 6 0 0 0 6 6z"),
+  ripple: '<circle cx="12" cy="12" r="2.5"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="9.5" stroke-width=".8"/>',
+  rgbs: '<circle cx="10" cy="12" r="5.5" stroke="#f55"/><circle cx="14" cy="12" r="5.5" stroke="#58f"/>',
   sharp: F + '<path d="M5.5 15.5 9 9l3 6 3-6 3.5 6.5"/>',
   chroma: F + '<path d="M3.5 9 9 3.5M3.5 14.5 14.5 3.5M3.5 20 20 3.5M9 20.5 20.5 9M14.5 20.5l6-6" stroke-width=".6"/><path d="M9.5 11a2.5 2.5 0 1 1 5 0 2.5 2.5 0 0 1-5 0zM7.5 19a4.5 4.5 0 0 1 9 0"/>',
   icomp: '<rect x="3" y="3" width="13" height="11" rx="2"/>' + f("M10 10h9a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2z"),
@@ -18399,7 +18722,7 @@ function fxApply(c, id) {
     changed();
     return;
   }
-  var unit = id.indexOf("cc:") === 0 ? "color" : id === "sel" ? "sel" : id === "blur" ? "fxblur" : id === "mosaic" ? "fxmosaic" : id === "vig" || id === "rblur" || id === "lblur" || id === "rsz" || id === "flip" || id === "loop" || id === "chroma" || id === "glow" || id === "flash" || id === "dclip" || id === "sharp" || id === "mono" || id === "icomp" || id === "seg" || id === "face" || id === "fade" ? id : { "st:shadow": "stShadow", "st:border": "stBorder", "st:crop": "stCrop", "st:mask": "stMask", "st:maskRect": "stMask", "st:maskEllipse": "stMask", "st:grad": "stGrad", "st:bevel": "stBevel" }[id];
+  var unit = id.indexOf("cc:") === 0 ? "color" : id === "sel" ? "sel" : id === "blur" ? "fxblur" : id === "mosaic" ? "fxmosaic" : id === "vig" || id === "rblur" || id === "lblur" || id === "rsz" || id === "flip" || id === "loop" || id === "chroma" || id === "glow" || id === "flash" || id === "dclip" || id === "sharp" || id === "ripple" || id === "rgbs" || id === "mono" || id === "icomp" || id === "seg" || id === "face" || id === "fade" ? id : { "st:shadow": "stShadow", "st:border": "stBorder", "st:crop": "stCrop", "st:mask": "stMask", "st:maskRect": "stMask", "st:maskEllipse": "stMask", "st:grad": "stGrad", "st:bevel": "stBevel" }[id];
   var INIT = { sel: { slS: "rect" }, rblur: { rbA: 30 }, lblur: { lbR: 12 }, blur: { fxBlur: 8 }, mosaic: { fxMosaic: 24 }, vig: { fxVig: 40 }, "st:border": { bdW: 8 }, "st:shadow": { shOp: 60 }, "st:crop": { cpL: 10, cpR: 10 }, "st:mask": { mkS: "rect" }, "st:maskRect": { mkS: "rect" }, "st:maskEllipse": { mkS: "ellipse" }, "st:grad": { grOp: 40 }, "st:bevel": { bvW: 12 } };
   if (unit && MULTI[unit] && (c.type === "media" || c.type === "title") && unitOn(c, unit, false)) {
     mark();
@@ -18457,6 +18780,19 @@ function fxApply(c, id) {
   } else if (id === "sharp") {
     if (!(+c.srA > 0)) c.srA = 80;
     S.open.sharp = 1;
+  } else if (id === "ripple") {
+    if (!(+c.rpA > 0)) {
+      c.rpA = 12;
+      c.rpL = c.rpL || 80;
+      c.rpS = c.rpS != null ? c.rpS : 1;
+    }
+    S.open.ripple = 1;
+  } else if (id === "rgbs") {
+    if (!(+c.caA > 0)) {
+      c.caA = 8;
+      c.caD = c.caD || 0;
+    }
+    S.open.rgbs = 1;
   } else if (id === "mono") {
     if (!(+c.moS > 0)) {
       c.moS = 100;
@@ -18469,8 +18805,7 @@ function fxApply(c, id) {
       var cand = P.media.filter(function(m) {
         return (m.k === "画像" || m.k === "映像") && m.id !== c.m && (m.url || m.file);
       })[0];
-      if (cand) c.icM = cand.id;
-      else toast("重ねる画像・動画を読み込んでください");
+      c.icM = cand ? cand.id : "";
     }
   } else if (id === "seg") {
     if (!c.sgM) c.sgM = "blur";
@@ -18544,9 +18879,9 @@ function fxLib() {
       return ["cc:" + p.id, p.name, { warm: "linear-gradient(135deg,#f6c27a,#e07b39)", cool: "linear-gradient(135deg,#9fd3f5,#3b7bd1)", vivid: "linear-gradient(135deg,#ff5f6d,#ffc371)", soft: "linear-gradient(135deg,#c9bfb2,#8e8a84)", bright: "linear-gradient(135deg,#fff3c4,#f5c542)", night: "linear-gradient(135deg,#3a4a7a,#141a33)", mono: "linear-gradient(135deg,#eee,#333)" }[p.id]];
     })],
     ["ブラー", [["rblur", "放射ブラー", "repeating-conic-gradient(#9ab 0 6deg,#cde 6deg 12deg)"], ["lblur", "レンズブラー", "radial-gradient(circle at 30% 40%,#fff8 0 12%,transparent 13%),radial-gradient(circle at 65% 60%,#fff6 0 16%,transparent 17%),#7a8a9a"], ["mb", "モーションブラー", "linear-gradient(90deg,transparent,var(--ac) 45%,var(--ac) 55%,transparent),var(--bg4)"]]],
-    ["変形", [["rsz", "リサイズ", "linear-gradient(#8ab,#8ab) center/80% 45% no-repeat,#2a3a4a"], ["flip", "左右反転", "linear-gradient(90deg,#8ab 0 50%,#456 50%)"], ["loop", "画像ループ", "repeating-linear-gradient(90deg,#8ab 0 30%,#456 30% 50%) 0 0/50% 50%"]]],
+    ["変形", [["rsz", "リサイズ", "linear-gradient(#8ab,#8ab) center/80% 45% no-repeat,#2a3a4a"], ["flip", "左右反転", "linear-gradient(90deg,#8ab 0 50%,#456 50%)"], ["ripple", "波紋", "repeating-radial-gradient(circle,#8ab 0 3px,#345 3px 7px)"], ["loop", "画像ループ", "repeating-linear-gradient(90deg,#8ab 0 30%,#456 30% 50%) 0 0/50% 50%"]]],
     ["光", [["glow", "発光", "radial-gradient(circle,#fff 0,#9cf 30%,#234 70%)"], ["flash", "閃光", "radial-gradient(circle,#fff 0 40%,#ddd 70%,#888)"]]],
-    ["色・質感", [["mono", "単色化", "linear-gradient(90deg,#3a2a1a,#d8b48a)"], ["sharp", "シャープ", "repeating-linear-gradient(90deg,#222 0 3px,#ddd 3px 6px)"]]],
+    ["色・質感", [["mono", "単色化", "linear-gradient(90deg,#3a2a1a,#d8b48a)"], ["rgbs", "色ずれ", "linear-gradient(90deg,#f44 0 30%,#ddd 30% 70%,#48f 70%)"], ["sharp", "シャープ", "repeating-linear-gradient(90deg,#222 0 3px,#ddd 3px 6px)"]]],
     ["合成", [["chroma", "クロマキー", "linear-gradient(90deg,#3c4 0 50%,#456 50%)"], ["icomp", "画像・動画合成", "linear-gradient(135deg,#f6c27a 0 50%,#3b7bd1 50%)"], ["seg", "人物の切り抜き", "radial-gradient(ellipse 22% 38% at 50% 62%,#f0d9c4 0 96%,transparent 100%),radial-gradient(circle at 50% 26%,#f0d9c4 0 13%,transparent 14%),linear-gradient(135deg,#6b8aa8,#2a3a4a)"], ["fade", "フェード", "linear-gradient(90deg,#000,#8ab 50%,#000)"]]]
     /* トラッキング（デスクトップ版）：追い方ごとに付ける */
   ].concat([["トラッキング", [["tr:std", "標準トラッカー", "radial-gradient(circle,transparent 0 30%,var(--ac) 31% 36%,transparent 37%),linear-gradient(90deg,transparent 49%,var(--ac) 49% 51%,transparent 51%),#2a3a4a"], ["tr:vit", "AI トラッカー（ViT）", "linear-gradient(#0000,#0000) padding-box,radial-gradient(circle,#9cf 0 18%,transparent 20%),repeating-linear-gradient(90deg,#3a4a6a 0 4px,#2a3a5a 4px 8px)"], ["tr:det", "AI トラッカー（物体検出）", "linear-gradient(var(--ac),var(--ac)) 30% 30%/40% 2px no-repeat,linear-gradient(var(--ac),var(--ac)) 30% 70%/40% 2px no-repeat,linear-gradient(var(--ac),var(--ac)) 30% 30%/2px 40% no-repeat,linear-gradient(var(--ac),var(--ac)) 70% 30%/2px 40% no-repeat,#3a4a3a"], ["sel", "選択範囲", "linear-gradient(#0000,#0000) padding-box,#2a3a4a"]]]]).concat([
@@ -18612,7 +18947,7 @@ function canFx(c, id) {
     return faceReady() && !!fm && (fm.k === "映像" || fm.k === "画像") && aiSrcOk(fm);
   }
   if (id.indexOf("tr:") === 0) return !!(HOST && HOST.track) && isVideoClip(c);
-  if (id === "glow" || id === "flash" || id === "dclip" || id === "sharp" || id === "mono" || id === "fade") return pic2 || tit;
+  if (id === "glow" || id === "flash" || id === "dclip" || id === "sharp" || id === "ripple" || id === "rgbs" || id === "mono" || id === "fade") return pic2 || tit;
   if (id === "rblur" || id === "lblur" || id === "rsz" || id === "flip" || id === "loop") return pic2 || tit;
   return pic2 || c.type === "adj" || tit;
 }
@@ -18772,7 +19107,7 @@ function stampRows() {
   }) ? S.stampM : imgs.length ? imgs[0].id : "", part = S.stampP || "eyes";
   return '<div class="fg"><span>スタンプ</span>' + (imgs.length ? '<select class="inp" data-in="stampM" aria-label="スタンプの画像">' + imgs.map(function(m) {
     return '<option value="' + h(m.id) + '"' + (m.id === cur2 ? " selected" : "") + ">" + h(m.n) + "</option>";
-  }).join("") + "</select>" : '<span class="mu">画像がありません</span>') + '</div><div class="fg"><span>位置</span><span class="seg">' + STAMP_PARTS.map(function(x) {
+  }).join("") + "</select>" : '<span class="mu">画像がありません</span>') + '</div><div class="fg"><span></span>' + btn("画像ファイルを読み込み", "fxPick", "stamp", "s") + '</div><div class="fg"><span>位置</span><span class="seg">' + STAMP_PARTS.map(function(x) {
     return btn(x[1], "stampP", x[0], "s" + (part === x[0] ? " on" : ""));
   }).join("") + "</span></div>" + (imgs.length ? '<div class="row" style="gap:6px">' + btn("スタンプを置く", "stampGo", cur2, "s") + "</div>" : "");
 }
@@ -18839,10 +19174,12 @@ function lowerArea(c) {
   if (m === "tl") return tl;
   return "<div " + pvh("fxS", 260, true) + ';flex:none;position:relative;display:flex;flex-direction:column;border-bottom:1px solid var(--ln)">' + tl + vsplitter("fxS") + "</div>" + kf + tlFoot();
 }
-var UNIT_TITLE = { sel: "選択範囲", glow: "発光", flash: "閃光", dclip: "斜めクリッピング", sharp: "シャープ", mono: "単色化", icomp: "画像・動画合成", seg: "人物の切り抜き", face: "顔を隠す", fade: "フェード", chroma: "クロマキー", rsz: "リサイズ", flip: "左右反転", loop: "画像ループ", color: "色補正", fxblur: "ぼかし", fxmosaic: "モザイク", rblur: "放射ブラー", lblur: "レンズブラー", mblur: "モーションブラー", vig: "周辺を暗く", stBorder: "縁取り", stGrad: "グラデーション", stBevel: "凸エッジ", stCrop: "クリッピング", stMask: "マスク", stShadow: "シャドー" };
+var UNIT_TITLE = { sel: "選択範囲", glow: "発光", flash: "閃光", dclip: "斜めクリッピング", sharp: "シャープ", ripple: "波紋", rgbs: "色ずれ", mono: "単色化", icomp: "画像・動画合成", seg: "人物の切り抜き", face: "顔を隠す", fade: "フェード", chroma: "クロマキー", rsz: "リサイズ", flip: "左右反転", loop: "画像ループ", color: "色補正", fxblur: "ぼかし", fxmosaic: "モザイク", rblur: "放射ブラー", lblur: "レンズブラー", mblur: "モーションブラー", vig: "周辺を暗く", stBorder: "縁取り", stGrad: "グラデーション", stBevel: "凸エッジ", stCrop: "クリッピング", stMask: "マスク", stShadow: "シャドー" };
 var UNIT_KEYS = {
   sel: ["slS", "slX", "slY", "slW", "slH", "slR", "slF", "slE", "slInv", "slP", "slA", "slC", "slT"],
   glow: ["glS", "glR"],
+  ripple: ["rpA", "rpL", "rpS", "rpX", "rpY"],
+  rgbs: ["caA", "caD"],
   flash: ["flA", "flC"],
   dclip: ["dcOn", "dcA", "dcP", "dcF"],
   sharp: ["srA"],
@@ -18904,6 +19241,10 @@ function unitBody(c, u) {
       return numRow("角度", c, "dcA") + numRow("位置", c, "dcP") + numRow("境界のぼかし", c, "dcF");
     case "sharp":
       return numRow("量", c, "srA");
+    case "ripple":
+      return numRow("振幅", c, "rpA") + numRow("波長", c, "rpL") + numRow("速さ", c, "rpS") + numRow("中心 X", c, "rpX") + numRow("中心 Y", c, "rpY");
+    case "rgbs":
+      return numRow("量", c, "caA") + numRow("角度", c, "caD");
     case "mono":
       return numRow("強さ", c, "moS") + colorRow("色", c, "moC");
     case "fade":
@@ -18914,7 +19255,7 @@ function unitBody(c, u) {
       });
       return '<div class="fg"><span>素材</span><select class="inp" data-in="fxSel" data-cid="' + c.id + '" data-k="icM" aria-label="重ねる素材"><option value="">（選ぶ）</option>' + ms2.map(function(m) {
         return '<option value="' + m.id + '"' + (dv(c, "icM") === m.id ? " selected" : "") + ">" + h(m.n) + "</option>";
-      }).join("") + "</select></div>" + numRow("不透明度", c, "icO") + '<div class="fg"><span>合成</span><select class="inp" data-in="fxSel" data-cid="' + c.id + '" data-k="icB" aria-label="合成モード">' + IC_MODES.map(function(q2) {
+      }).join("") + '</select></div><div class="fg"><span></span>' + btn("画像・動画ファイルを読み込み", "fxPick", "icM|" + c.id, "s") + "</div>" + numRow("不透明度", c, "icO") + '<div class="fg"><span>合成</span><select class="inp" data-in="fxSel" data-cid="' + c.id + '" data-k="icB" aria-label="合成モード">' + IC_MODES.map(function(q2) {
         return '<option value="' + q2[0] + '"' + (dv(c, "icB") === q2[0] ? " selected" : "") + ">" + q2[1] + "</option>";
       }).join("") + "</select></div>";
     case "seg":
@@ -19827,7 +20168,7 @@ function canUse$1(m) {
   return m.url && !m.loading || m.sample && m.k !== "音声" && m.k !== "テイク";
 }
 function bg(m) {
-  return m.thumb ? "#000 url(" + m.thumb + ") center / cover" : m.k === "音声" ? "#2f6b45" : m.k === "テイク" ? "#5a4a8a" : (m.col || ["#555"])[0];
+  return m.thumb ? "#000 url(" + m.thumb + ") center / cover" : m.k === "音声" ? "#2f5f66" : m.k === "テイク" ? "#5a4a8a" : (m.col || ["#555"])[0];
 }
 function code(m) {
   return m.c && (!m.file || m.cSet) ? m.c : "";
@@ -19840,13 +20181,13 @@ function dur(m) {
   return m.k === "画像" ? "" : mmss(m.d);
 }
 function card$1(m, cols) {
-  var can = canUse$1(m), on = S.asel === m.id, wv = !m.thumb && (m.k === "音声" || m.k === "テイク") && m.d ? '<span class="tbw">' + waveOf(m, 0, m.d, cols === 1 ? 260 : 120, m.k === "テイク" ? "#c9b8f2" : "#9fe0b4") + "</span>" : "";
+  var can = canUse$1(m), on = S.asel === m.id, wv = !m.thumb && (m.k === "音声" || m.k === "テイク") && m.d ? '<span class="tbw">' + waveOf(m, 0, m.d, cols === 1 ? 260 : 120, m.k === "テイク" ? "#c9b8f2" : "#b9dde2") + "</span>" : "";
   var cd = code(m), d = dur(m);
   return '<div class="apc' + (on ? " on" : "") + '"' + (can ? ' data-am="' + m.id + '"' : "") + A("asel", m.id) + ' title="' + h(m.n) + '"><div class="apth" style="background:' + bg(m) + '"' + (m.k === "映像" && m.url ? ' data-scv="' + m.id + '"' : "") + ">" + wv + (cd ? '<span class="apb tl">' + h(cd) + "</span>" : "") + (d ? '<span class="apb br">' + d + "</span>" : "") + (isUsed(m) ? '<span class="apu" title="使用中">' + SV$1('<path d="M5 12l5 5 9-10"/>').replace('width="16" height="16"', 'width="10" height="10"').replace('stroke-width="1.8"', 'stroke-width="3.2"') + "</span>" : "") + (can ? '<button class="apadd" aria-label="「' + h(m.n) + '」をタイムラインに追加" title="タイムラインに追加"' + A("addtl", m.id) + ">" + ic("plus", 14) + "</button>" : "") + '</div><div class="apn">' + rdot(m) + "<span>" + h(m.n) + "</span></div></div>";
 }
 function row$2(m) {
   var can = canUse$1(m), on = S.asel === m.id, r = D$2.rights[m.r] || ["—", ""];
-  var wv = !m.thumb && (m.k === "音声" || m.k === "テイク") && m.d ? '<span class="tbw">' + waveOf(m, 0, m.d, 52, m.k === "テイク" ? "#c9b8f2" : "#9fe0b4") + "</span>" : "";
+  var wv = !m.thumb && (m.k === "音声" || m.k === "テイク") && m.d ? '<span class="tbw">' + waveOf(m, 0, m.d, 52, m.k === "テイク" ? "#c9b8f2" : "#b9dde2") + "</span>" : "";
   return '<div class="apr' + (on ? " on" : "") + '"' + (can ? ' data-am="' + m.id + '"' : "") + A("asel", m.id) + '><span class="apth" style="background:' + bg(m) + '">' + wv + '</span><span class="aprn"><b>' + h(m.n) + '</b><span class="' + (m.r === "wn" ? "t-wn" : "mu") + '">' + rdot(m) + h(r[0]) + '</span></span><span class="mu apcd">' + h(code(m)) + '</span><span class="mu apdu">' + dur(m) + "</span></div>";
 }
 function projBody() {
@@ -20524,7 +20865,7 @@ function clipHtml(c, r, pps) {
     if (c.type === "adj") return '<div class="ci adj' + cls + '" data-c="' + c.id + '"' + tip + ' style="' + st + cst + "line-height:" + (r.h - 2) + 'px">' + nm + tm + "</div>";
     return '<div class="ci video' + cls + '" data-c="' + c.id + '"' + tip + ' style="' + st + (cc ? "border-color:" + cc + ";" : "") + '"><div class="chd"' + (cc ? ' style="background:' + cc + ';color:#1a1a1a"' : "") + ">" + fx + nm + spdTag(c) + (c.link ? '<span class="lnk" aria-hidden="true">⛓</span>' : "") + "</div>" + (r.h >= 40 ? '<div class="fm" style="' + filmStyle(m) + '"></div>' : "") + tm + "</div>";
   }
-  var k = m && m.k === "音声" ? "bgm" : m && m.k === "テイク" ? "na" : "wave", fill = { wave: "#cfe9ff", bgm: "#c4f5e4", na: "#e4dafc" }[k];
+  var k = m && m.k === "音声" ? "bgm" : m && m.k === "テイク" ? "na" : "wave", fill = { wave: "#d8ecef", bgm: "#cfe4e7", na: "#e4dafc" }[k];
   return '<div class="ci ' + k + " snd" + cls + '" data-c="' + c.id + '"' + tip + ' style="' + st + cst + '">' + (m && m.k !== "画像" ? waveOf(m, mediaAt(c, c.in), mediaAt(c, c.out), Math.max(4, Math.round(w)), fill, waveOpt(c)) : "") + '<span class="cl">' + nm + spdTag(c) + (c.vol ? "　" + (c.vol > 0 ? "+" : "") + (+c.vol).toFixed(1) + " dB" : "") + "</span>" + gainHtml(c, w, r.h - 2, pps, tr.lock) + tm + "</div>";
 }
 function waveOpt(c) {
@@ -21160,6 +21501,13 @@ function init$q() {
     ckB: { min: 0, max: 100, step: 1, unit: "%", def: 10, dec: 0 },
     ckSp: { min: 0, max: 100, step: 1, unit: "%", def: 50, dec: 0 },
     glS: { min: 0, max: 300, step: 1, unit: "%", def: 60, dec: 0 },
+    rpA: { min: 0, max: 100, step: 0.5, unit: "px", def: 12, dec: 1 },
+    rpL: { min: 10, max: 400, step: 1, unit: "px", def: 80, dec: 0 },
+    rpS: { min: -5, max: 5, step: 0.1, unit: "", def: 1, dec: 1 },
+    rpX: { min: -50, max: 50, step: 0.5, unit: "%", def: 0, dec: 1 },
+    rpY: { min: -50, max: 50, step: 0.5, unit: "%", def: 0, dec: 1 },
+    caA: { min: 0, max: 100, step: 0.5, unit: "px", def: 8, dec: 1 },
+    caD: { min: -180, max: 180, step: 1, unit: "°", def: 0, dec: 0 },
     glR: { min: 1, max: 200, step: 1, unit: "px", def: 20, dec: 0 },
     flA: { min: 0, max: 100, step: 1, unit: "%", def: 60, dec: 0 },
     dcA: { min: -180, max: 180, step: 1, unit: "°", def: 30, dec: 0 },
@@ -22073,6 +22421,7 @@ function applyDesign() {
   var r = S.theme === "system" ? mq.matches ? "light" : "dark" : S.theme;
   document.documentElement.dataset.theme = r;
   document.documentElement.dataset.accent = S.accent;
+  document.documentElement.dataset.skin = S.skin;
   persist();
 }
 function toast(m) {
@@ -24445,6 +24794,45 @@ function init$i() {
       changed();
       toast(t.id + " を追加しました");
     },
+    renTrk: function(v) {
+      var id = v || S.cxTrack, tr = T$1(id), el = document.querySelector('[data-trh="' + id + '"] .nm');
+      if (!tr || !el) return;
+      var inp = document.createElement("input");
+      inp.className = "inp trnm";
+      inp.value = tr.name || "";
+      inp.maxLength = 40;
+      inp.setAttribute("aria-label", "トラック名");
+      el.replaceWith(inp);
+      inp.focus();
+      inp.select();
+      var done2 = false, fin = function(ok2) {
+        if (done2) return;
+        done2 = true;
+        var n = inp.value.trim();
+        if (ok2 && n !== (tr.name || "")) {
+          mark();
+          tr.name = n;
+          changed();
+        }
+        draw();
+      };
+      inp.addEventListener("keydown", function(e) {
+        e.stopPropagation();
+        if (e.key === "Enter") {
+          e.preventDefault();
+          fin(true);
+        } else if (e.key === "Escape") {
+          e.preventDefault();
+          fin(false);
+        }
+      });
+      inp.addEventListener("blur", function() {
+        fin(true);
+      });
+      inp.addEventListener("pointerdown", function(e) {
+        e.stopPropagation();
+      });
+    },
     delTrk: function() {
       if (S.cxTrack) delTrack(S.cxTrack);
     },
@@ -24680,6 +25068,50 @@ function init$i() {
       var a = String(v).split("|"), id = a[0], c = C(id.split("::")[0]);
       if (c) selDetail(c, id.split("::")[1] || "sel", a[1]);
     },
+    /* 画像・動画合成とスタンプ：外のファイルを読み込み、素材に追加して、そのまま選ぶ（v：'icM|クリップ' か 'stamp'） */
+    fxPick: function(v) {
+      var a = String(v).split("|"), img = a[0] === "stamp", ok2 = function(m) {
+        return m && (m.k === "画像" || !img && m.k === "映像");
+      };
+      var use = function(m) {
+        if (!ok2(m)) return toast(img ? "画像ファイルを選んでください" : "画像か動画のファイルを選んでください");
+        if (img) {
+          S.stampM = m.id;
+          draw();
+          return;
+        }
+        var c = hostById(a[1]);
+        if (!c) return;
+        mark();
+        c.icM = m.id;
+        changed();
+      };
+      if (HOST) {
+        HOST.media.pick(false).then(function(p) {
+          if (!p || !p.length) return;
+          var have2 = P.media.find(function(m) {
+            return m.path === p[0];
+          });
+          if (have2) return use(have2);
+          importPaths(p, null, function(added) {
+            if (added[0]) use(added[0]);
+          });
+        }).catch(function(e) {
+          toast(String(e));
+        });
+        return;
+      }
+      var i = document.createElement("input");
+      i.type = "file";
+      i.accept = img ? "image/*" : "image/*,video/*";
+      i.onchange = function() {
+        if (i.files && i.files.length) importFiles([i.files[0]], null, function(added) {
+          if (added[0]) use(added[0]);
+          else if (i.files[0]) toast(img ? "画像ファイルを選んでください" : "画像か動画のファイルを選んでください");
+        });
+      };
+      i.click();
+    },
     selTkClear: function(v) {
       var id = String(v), c = C(id.split("::")[0]);
       if (c) selTrackClear(c, id.split("::")[1] || "sel");
@@ -24831,6 +25263,12 @@ function init$i() {
     pAcc: function(v) {
       S.accent = v;
       applyDesign();
+      renderPrefs();
+    },
+    pSkin: function(v) {
+      S.skin = v;
+      applyDesign();
+      draw();
       renderPrefs();
     },
     kSet: function(v) {
@@ -25295,7 +25733,7 @@ function init$i() {
       });
       else {
         var ua = navigator.userAgent, br = /Edg\//.test(ua) ? "Edge" : /Firefox\//.test(ua) ? "Firefox" : /CriOS|Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : "ブラウザ", os = /iPad|iPhone/.test(ua) || /Macintosh/.test(ua) && navigator.maxTouchPoints > 1 ? "iPadOS / iOS" : /Android/.test(ua) ? "Android" : /Windows/.test(ua) ? "Windows" : /Mac OS X/.test(ua) ? "macOS" : /CrOS/.test(ua) ? "ChromeOS" : /Linux/.test(ua) ? "Linux" : "—";
-        show([["バージョン", "0.47.0（ブラウザ版）"], ["更新日時", "2026/12/19 16:22"], ["ブラウザ", br + " / " + os], ["動作環境", ua]]);
+        show([["バージョン", "0.49.0（ブラウザ版）"], ["更新日時", "2026/12/19 22:23"], ["ブラウザ", br + " / " + os], ["動作環境", ua]]);
       }
     },
     help: function() {
@@ -31919,7 +32357,7 @@ function atlOnHead(t, follow2) {
   }
   paintHead();
 }
-var KIND_COL = { wave: "#cfe9ff", bgm: "#c4f5e4", na: "#e4dafc" }, KIND_COL_LT = { wave: "#2f6fb5", bgm: "#1d8762", na: "#6a4fc2" };
+var KIND_COL = { wave: "#d8ecef", bgm: "#cfe4e7", na: "#e4dafc" }, KIND_COL_LT = { wave: "#2f6670", bgm: "#2f6f78", na: "#6a4fc2" };
 function lightUi() {
   try {
     return getComputedStyle(document.documentElement).colorScheme === "light";
@@ -33533,6 +33971,12 @@ document.addEventListener("pointerdown", function(e) {
   S.tgtTrack = S.tgtTrack === h2.dataset.trh ? null : h2.dataset.trh;
   if (!S.tgtTrack) delete S.tgtTrack;
   markTarget();
+});
+document.addEventListener("dblclick", function(e) {
+  var h2 = e.target.closest && e.target.closest("[data-trh]");
+  if (!h2 || e.target.closest("button,input,select")) return;
+  e.preventDefault();
+  ACT.renTrk(h2.dataset.trh);
 });
 const XF_MIN = 0.01;
 function xfadeOverlap(a, b3) {
@@ -35917,7 +36361,7 @@ function init$6() {
       e.preventDefault();
       closeMenu();
       S.cxTrack = th.dataset.trh;
-      openCx(e.clientX, e.clientY, [["映像トラックを追加", "addV"], ["音声トラックを追加", "addA"], "-", [th.dataset.trh + " を削除", "delTrk"]]);
+      openCx(e.clientX, e.clientY, [["映像トラックを追加", "addV"], ["音声トラックを追加", "addA"], "-", ["トラック名を変更", "renTrk"], "-", [th.dataset.trh + " を削除", "delTrk"]]);
       return;
     }
     var bd = e.target.closest("[data-body]");
